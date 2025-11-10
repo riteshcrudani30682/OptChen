@@ -1,0 +1,1316 @@
+2025-11-05 22:28:59,422 INFO ai_trading: AITradingAnalyzer initialized with model=llama3.2:latest
+2025-11-05 22:29:00,341 INFO ai_trading: Saved market data at 2025-11-05 22:29:00 spot=25597.65
+2025-11-05 22:29:24,483 INFO ai_trading: Recorded trade id=2 signal=BUY CALL entry=25597.65
+2025-11-06 09:08:50,251 INFO ai_trading: AITradingAnalyzer initialized with model=llama3.2:latest
+2025-11-06 09:08:51,335 INFO ai_trading: Saved market data at 2025-11-06 09:08:51 spot=25597.65
+2025-11-06 09:13:14,916 INFO ai_trading: Saved market data at 2025-11-06 09:13:14 spot=25597.65
+2025-11-06 09:13:26,899 INFO ai_trading: Recorded trade id=3 signal=BUY CALL entry=25597.65
+2025-11-06 09:17:27,393 INFO ai_trading: Saved market data at 2025-11-06 09:17:27 spot=25642.7
+2025-11-06 09:21:42,256 INFO ai_trading: Saved market data at 2025-11-06 09:21:42 spot=25655.4
+2025-11-06 09:25:54,873 INFO ai_trading: Saved market data at 2025-11-06 09:25:54 spot=25664
+2025-11-06 09:29:31,667 INFO ai_trading: AITradingAnalyzer initialized with model=codellama:latest
+2025-11-06 09:30:28,378 INFO ai_trading: AITradingAnalyzer initialized with model=llama3.2:latest
+2025-11-06 09:33:09,276 INFO ai_trading: AITradingAnalyzer initialized with model=codellama:latest
+2025-11-06 09:37:13,997 INFO ai_trading: AITradingAnalyzer initialized with model=codellama:latest
+2025-11-06 09:46:12,037 INFO ai_trading: AITradingAnalyzer initialized with model=llama3.2:latest
+2025-11-06 09:46:13,391 INFO ai_trading: Saved market data at 2025-11-06 09:46:13 spot=25602
+2025-11-06 09:46:31,374 INFO ai_trading: Recorded trade id=4 signal=BUY CALL entry=25602
+2025-11-06 09:51:31,992 INFO ai_trading: Saved market data at 2025-11-06 09:51:31 spot=25616
+2025-11-06 09:56:50,514 INFO ai_trading: Saved market data at 2025-11-06 09:56:50 spot=25617.7
+2025-11-06 09:56:57,675 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 09:57:28,197 INFO ai_trading: Saved market data at 2025-11-06 09:57:28 spot=25617.7
+2025-11-06 09:57:34,601 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 09:58:04,948 INFO ai_trading: Saved market data at 2025-11-06 09:58:04 spot=25618.85
+2025-11-06 09:58:10,708 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 09:58:41,090 INFO ai_trading: Saved market data at 2025-11-06 09:58:41 spot=25618.85
+2025-11-06 09:58:47,132 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 09:59:17,489 INFO ai_trading: Saved market data at 2025-11-06 09:59:17 spot=25621.9
+2025-11-06 09:59:23,259 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 09:59:53,638 INFO ai_trading: Saved market data at 2025-11-06 09:59:53 spot=25621.9
+2025-11-06 09:59:59,786 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:00:30,131 INFO ai_trading: Saved market data at 2025-11-06 10:00:30 spot=25621.9
+2025-11-06 10:00:36,186 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:01:06,607 INFO ai_trading: Saved market data at 2025-11-06 10:01:06 spot=25621.9
+2025-11-06 10:01:13,241 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:01:44,265 INFO ai_trading: Saved market data at 2025-11-06 10:01:44 spot=25621.9
+2025-11-06 10:01:50,263 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:02:20,631 INFO ai_trading: Saved market data at 2025-11-06 10:02:20 spot=25636.05
+2025-11-06 10:02:26,985 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:02:57,374 INFO ai_trading: Saved market data at 2025-11-06 10:02:57 spot=25635.2
+2025-11-06 10:03:03,507 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:03:33,957 INFO ai_trading: Saved market data at 2025-11-06 10:03:33 spot=25635.2
+2025-11-06 10:03:40,043 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:04:10,398 INFO ai_trading: Saved market data at 2025-11-06 10:04:10 spot=25636.15
+2025-11-06 10:04:16,339 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-06 10:04:46,731 INFO ai_trading: Saved market data at 2025-11-06 10:04:46 spot=25636.15
+2025-11-06 10:04:52,605 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:13:10,065 INFO ai_trading: AITradingAnalyzer initialized with model=llama3.2:latest
+2025-11-10 10:13:11,042 INFO ai_trading: Saved market data at 2025-11-10 10:13:11 spot=25563.05
+2025-11-10 10:13:38,343 INFO ai_trading: Recorded trade id=5 signal=BUY CALL entry=25563.05
+2025-11-10 10:13:59,823 INFO ai_trading: AITradingAnalyzer initialized with model=codellama:latest
+2025-11-10 10:14:00,814 INFO ai_trading: Saved market data at 2025-11-10 10:14:00 spot=25572
+2025-11-10 10:14:08,774 INFO ai_trading: Saved market data at 2025-11-10 10:14:08 spot=25567.85
+2025-11-10 10:14:20,832 INFO ai_trading: AITradingAnalyzer initialized with model=codellama:latest
+2025-11-10 10:14:21,770 INFO ai_trading: Saved market data at 2025-11-10 10:14:21 spot=25567.85
+2025-11-10 10:14:34,303 INFO ai_trading: Recorded trade id=6 signal=BUY CALL entry=25572
+2025-11-10 10:14:40,976 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:14:56,253 INFO ai_trading: Recorded trade id=7 signal=BUY CALL entry=25567.85
+2025-11-10 10:15:11,362 INFO ai_trading: Saved market data at 2025-11-10 10:15:11 spot=25572
+2025-11-10 10:15:19,197 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:15:49,593 INFO ai_trading: Saved market data at 2025-11-10 10:15:49 spot=25575
+2025-11-10 10:15:55,924 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:16:26,293 INFO ai_trading: Saved market data at 2025-11-10 10:16:26 spot=25575
+2025-11-10 10:16:32,983 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:16:56,626 INFO ai_trading: Saved market data at 2025-11-10 10:16:56 spot=25575.1
+2025-11-10 10:17:03,344 INFO ai_trading: Saved market data at 2025-11-10 10:17:03 spot=25575
+2025-11-10 10:17:12,144 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:17:42,525 INFO ai_trading: Saved market data at 2025-11-10 10:17:42 spot=25584
+2025-11-10 10:17:48,865 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:18:19,258 INFO ai_trading: Saved market data at 2025-11-10 10:18:19 spot=25580.45
+2025-11-10 10:19:06,031 INFO ai_trading: Saved market data at 2025-11-10 10:19:05 spot=25584
+2025-11-10 10:19:07,706 INFO ai_trading: Saved market data at 2025-11-10 10:19:07 spot=25580.45
+2025-11-10 10:19:28,004 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:19:58,405 INFO ai_trading: Saved market data at 2025-11-10 10:19:58 spot=25594.4
+2025-11-10 10:20:05,186 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:20:35,553 INFO ai_trading: Saved market data at 2025-11-10 10:20:35 spot=25594.4
+2025-11-10 10:20:42,060 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:21:12,430 INFO ai_trading: Saved market data at 2025-11-10 10:21:12 spot=25593.6
+2025-11-10 10:21:18,799 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:21:22,038 INFO ai_trading: Saved market data at 2025-11-10 10:21:22 spot=25593.6
+2025-11-10 10:21:49,207 INFO ai_trading: Saved market data at 2025-11-10 10:21:49 spot=25605.8
+2025-11-10 10:21:56,403 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:22:26,781 INFO ai_trading: Saved market data at 2025-11-10 10:22:26 spot=25605.8
+2025-11-10 10:22:33,154 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:23:03,530 INFO ai_trading: Saved market data at 2025-11-10 10:23:03 spot=25609.25
+2025-11-10 10:23:09,873 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:23:37,483 INFO ai_trading: Saved market data at 2025-11-10 10:23:37 spot=25609.25
+2025-11-10 10:23:40,251 INFO ai_trading: Saved market data at 2025-11-10 10:23:40 spot=25609.4
+2025-11-10 10:23:54,417 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:24:24,804 INFO ai_trading: Saved market data at 2025-11-10 10:24:24 spot=25609.25
+2025-11-10 10:24:31,327 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:25:01,760 INFO ai_trading: Saved market data at 2025-11-10 10:25:01 spot=25609.4
+2025-11-10 10:25:08,574 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:25:38,969 INFO ai_trading: Saved market data at 2025-11-10 10:25:38 spot=25610.4
+2025-11-10 10:25:44,799 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:25:48,619 INFO ai_trading: Saved market data at 2025-11-10 10:25:48 spot=25610.4
+2025-11-10 10:26:15,164 INFO ai_trading: Saved market data at 2025-11-10 10:26:15 spot=25610.4
+2025-11-10 10:26:22,464 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:26:52,837 INFO ai_trading: Saved market data at 2025-11-10 10:26:52 spot=25610.4
+2025-11-10 10:27:42,452 INFO ai_trading: Saved market data at 2025-11-10 10:27:42 spot=25614.9
+2025-11-10 10:28:03,068 INFO ai_trading: Saved market data at 2025-11-10 10:28:03 spot=25614.9
+2025-11-10 10:28:24,517 INFO ai_trading: Saved market data at 2025-11-10 10:28:24 spot=25614.9
+2025-11-10 10:28:32,241 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:29:02,616 INFO ai_trading: Saved market data at 2025-11-10 10:29:02 spot=25617.4
+2025-11-10 10:29:09,224 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:29:39,615 INFO ai_trading: Saved market data at 2025-11-10 10:29:39 spot=25617.4
+2025-11-10 10:29:46,044 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:30:16,498 INFO ai_trading: Saved market data at 2025-11-10 10:30:16 spot=25618.1
+2025-11-10 10:30:19,807 INFO ai_trading: Saved market data at 2025-11-10 10:30:19 spot=25618.1
+2025-11-10 10:30:23,033 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:30:53,389 INFO ai_trading: Saved market data at 2025-11-10 10:30:53 spot=25617.4
+2025-11-10 10:31:00,760 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:31:31,138 INFO ai_trading: Saved market data at 2025-11-10 10:31:31 spot=25617.4
+2025-11-10 10:32:20,094 INFO ai_trading: Saved market data at 2025-11-10 10:32:20 spot=25614.25
+2025-11-10 10:32:34,069 INFO ai_trading: Saved market data at 2025-11-10 10:32:34 spot=25617.2
+2025-11-10 10:33:04,401 INFO ai_trading: Saved market data at 2025-11-10 10:33:04 spot=25614.25
+2025-11-10 10:33:12,778 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:33:43,183 INFO ai_trading: Saved market data at 2025-11-10 10:33:43 spot=25618.05
+2025-11-10 10:33:50,234 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:34:20,607 INFO ai_trading: Saved market data at 2025-11-10 10:34:20 spot=25617.25
+2025-11-10 10:34:48,848 INFO ai_trading: Saved market data at 2025-11-10 10:34:48 spot=25617.25
+2025-11-10 10:35:07,589 INFO ai_trading: Saved market data at 2025-11-10 10:35:07 spot=25618.05
+2025-11-10 10:35:15,134 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:35:45,562 INFO ai_trading: Saved market data at 2025-11-10 10:35:45 spot=25624.2
+2025-11-10 10:35:52,226 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:36:22,628 INFO ai_trading: Saved market data at 2025-11-10 10:36:22 spot=25624.2
+2025-11-10 10:36:28,900 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:36:59,261 INFO ai_trading: Saved market data at 2025-11-10 10:36:59 spot=25623.25
+2025-11-10 10:37:02,861 INFO ai_trading: Saved market data at 2025-11-10 10:37:02 spot=25623.25
+2025-11-10 10:37:06,024 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:37:36,393 INFO ai_trading: Saved market data at 2025-11-10 10:37:36 spot=25614.3
+2025-11-10 10:37:44,374 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:38:14,717 INFO ai_trading: Saved market data at 2025-11-10 10:38:14 spot=25614.3
+2025-11-10 10:38:21,310 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:38:51,707 INFO ai_trading: Saved market data at 2025-11-10 10:38:51 spot=25614.4
+2025-11-10 10:38:57,986 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:39:18,898 INFO ai_trading: Saved market data at 2025-11-10 10:39:18 spot=25614.3
+2025-11-10 10:39:28,366 INFO ai_trading: Saved market data at 2025-11-10 10:39:28 spot=25605.15
+2025-11-10 10:39:37,709 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:40:08,080 INFO ai_trading: Saved market data at 2025-11-10 10:40:08 spot=25605.15
+2025-11-10 10:40:14,448 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:40:44,895 INFO ai_trading: Saved market data at 2025-11-10 10:40:44 spot=25605.15
+2025-11-10 10:41:31,736 INFO ai_trading: Saved market data at 2025-11-10 10:41:31 spot=25604.55
+2025-11-10 10:41:38,488 INFO ai_trading: Saved market data at 2025-11-10 10:41:38 spot=25605.15
+2025-11-10 10:41:52,860 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:42:23,235 INFO ai_trading: Saved market data at 2025-11-10 10:42:23 spot=25604.85
+2025-11-10 10:42:58,864 INFO ai_trading: AITradingAnalyzer initialized with model=llama3.2:latest
+2025-11-10 10:42:59,768 INFO ai_trading: Saved market data at 2025-11-10 10:42:59 spot=25607.25
+2025-11-10 10:43:08,618 INFO ai_trading: Saved market data at 2025-11-10 10:43:08 spot=25604.85
+2025-11-10 10:43:12,710 INFO ai_trading: Recorded trade id=8 signal=BUY CALL entry=25607.25
+2025-11-10 10:43:46,849 INFO ai_trading: Saved market data at 2025-11-10 10:43:46 spot=25607.25
+2025-11-10 10:43:56,300 INFO ai_trading: Saved market data at 2025-11-10 10:43:56 spot=25607.25
+2025-11-10 10:44:06,189 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:44:36,531 INFO ai_trading: Saved market data at 2025-11-10 10:44:36 spot=25606.75
+2025-11-10 10:44:42,969 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:45:13,477 INFO ai_trading: Saved market data at 2025-11-10 10:45:13 spot=25607.25
+2025-11-10 10:45:19,765 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:45:50,160 INFO ai_trading: Saved market data at 2025-11-10 10:45:50 spot=25598.45
+2025-11-10 10:45:56,223 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:46:00,262 INFO ai_trading: Saved market data at 2025-11-10 10:46:00 spot=25598.45
+2025-11-10 10:46:26,561 INFO ai_trading: Saved market data at 2025-11-10 10:46:26 spot=25598.45
+2025-11-10 10:46:33,925 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:47:04,302 INFO ai_trading: Saved market data at 2025-11-10 10:47:04 spot=25599.05
+2025-11-10 10:47:11,148 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:47:13,127 INFO ai_trading: Saved market data at 2025-11-10 10:47:13 spot=25599.05
+2025-11-10 10:47:19,959 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:47:41,561 INFO ai_trading: Saved market data at 2025-11-10 10:47:41 spot=25598.25
+2025-11-10 10:47:47,990 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:47:50,328 INFO ai_trading: Saved market data at 2025-11-10 10:47:50 spot=25599.05
+2025-11-10 10:48:11,877 INFO ai_trading: Saved market data at 2025-11-10 10:48:11 spot=25599.05
+2025-11-10 10:48:18,430 INFO ai_trading: Saved market data at 2025-11-10 10:48:18 spot=25598.25
+2025-11-10 10:48:32,725 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:49:03,096 INFO ai_trading: Saved market data at 2025-11-10 10:49:03 spot=25598.25
+2025-11-10 10:49:09,807 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:49:40,169 INFO ai_trading: Saved market data at 2025-11-10 10:49:40 spot=25598.25
+2025-11-10 10:49:46,738 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:50:17,147 INFO ai_trading: Saved market data at 2025-11-10 10:50:17 spot=25598.15
+2025-11-10 10:50:23,714 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:50:26,363 INFO ai_trading: Saved market data at 2025-11-10 10:50:26 spot=25598.15
+2025-11-10 10:50:54,137 INFO ai_trading: Saved market data at 2025-11-10 10:50:54 spot=25598.15
+2025-11-10 10:51:01,335 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:51:31,678 INFO ai_trading: Saved market data at 2025-11-10 10:51:31 spot=25598.65
+2025-11-10 10:51:39,265 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:52:09,471 INFO ai_trading: Saved market data at 2025-11-10 10:52:09 spot=25598.1
+2025-11-10 10:52:09,622 INFO ai_trading: Saved market data at 2025-11-10 10:52:09 spot=25598.35
+2025-11-10 10:52:16,387 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:52:38,829 INFO ai_trading: Saved market data at 2025-11-10 10:52:38 spot=25598.35
+2025-11-10 10:52:46,780 INFO ai_trading: Saved market data at 2025-11-10 10:52:46 spot=25598.1
+2025-11-10 10:53:02,639 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:53:10,713 INFO ai_trading: Saved market data at 2025-11-10 10:53:10 spot=25598.35
+2025-11-10 10:53:32,989 INFO ai_trading: Saved market data at 2025-11-10 10:53:32 spot=25592.65
+2025-11-10 10:54:15,845 INFO ai_trading: Saved market data at 2025-11-10 10:54:15 spot=25592.65
+2025-11-10 10:54:55,875 INFO ai_trading: Saved market data at 2025-11-10 10:54:55 spot=25592.65
+2025-11-10 10:55:00,260 INFO ai_trading: Saved market data at 2025-11-10 10:55:00 spot=25589.5
+2025-11-10 10:55:21,241 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:55:51,623 INFO ai_trading: Saved market data at 2025-11-10 10:55:51 spot=25589.5
+2025-11-10 10:55:58,621 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:56:28,973 INFO ai_trading: Saved market data at 2025-11-10 10:56:28 spot=25603.95
+2025-11-10 10:57:14,772 INFO ai_trading: Saved market data at 2025-11-10 10:57:14 spot=25609.45
+2025-11-10 10:57:15,965 INFO ai_trading: Saved market data at 2025-11-10 10:57:15 spot=25609.45
+2025-11-10 10:57:42,496 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:57:57,462 INFO ai_trading: Saved market data at 2025-11-10 10:57:57 spot=25610.8
+2025-11-10 10:58:04,743 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:58:12,854 INFO ai_trading: Saved market data at 2025-11-10 10:58:12 spot=25610.8
+2025-11-10 10:58:19,756 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:58:35,078 INFO ai_trading: Saved market data at 2025-11-10 10:58:35 spot=25609.45
+2025-11-10 10:58:41,620 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 10:58:50,187 INFO ai_trading: Saved market data at 2025-11-10 10:58:50 spot=25614.05
+2025-11-10 10:59:12,033 INFO ai_trading: Saved market data at 2025-11-10 10:59:11 spot=25614.05
+2025-11-10 10:59:36,108 INFO ai_trading: Saved market data at 2025-11-10 10:59:36 spot=25614.05
+2025-11-10 10:59:39,718 INFO ai_trading: Saved market data at 2025-11-10 10:59:39 spot=25614.05
+2025-11-10 10:59:58,741 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:00:29,091 INFO ai_trading: Saved market data at 2025-11-10 11:00:29 spot=25614.05
+2025-11-10 11:01:21,622 INFO ai_trading: Saved market data at 2025-11-10 11:01:21 spot=25613.3
+2025-11-10 11:01:52,479 INFO ai_trading: Saved market data at 2025-11-10 11:01:52 spot=25613.3
+2025-11-10 11:02:06,846 INFO ai_trading: Saved market data at 2025-11-10 11:02:06 spot=25613.3
+2025-11-10 11:02:14,131 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:02:44,520 INFO ai_trading: Saved market data at 2025-11-10 11:02:44 spot=25614.35
+2025-11-10 11:02:51,336 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:03:21,712 INFO ai_trading: Saved market data at 2025-11-10 11:03:21 spot=25621.15
+2025-11-10 11:03:25,546 INFO ai_trading: Saved market data at 2025-11-10 11:03:25 spot=25621.15
+2025-11-10 11:03:28,034 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:03:34,876 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:03:58,369 INFO ai_trading: Saved market data at 2025-11-10 11:03:58 spot=25621.15
+2025-11-10 11:04:05,141 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:04:05,203 INFO ai_trading: Saved market data at 2025-11-10 11:04:05 spot=25621.15
+2025-11-10 11:04:06,721 INFO ai_trading: Saved market data at 2025-11-10 11:04:06 spot=25621.15
+2025-11-10 11:04:11,747 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:04:35,544 INFO ai_trading: Saved market data at 2025-11-10 11:04:35 spot=25621.15
+2025-11-10 11:04:42,078 INFO ai_trading: Saved market data at 2025-11-10 11:04:42 spot=25621.15
+2025-11-10 11:04:43,088 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:04:49,911 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:05:13,455 INFO ai_trading: Saved market data at 2025-11-10 11:05:13 spot=25628.15
+2025-11-10 11:05:20,256 INFO ai_trading: Saved market data at 2025-11-10 11:05:20 spot=25621.15
+2025-11-10 11:06:05,080 INFO ai_trading: Saved market data at 2025-11-10 11:06:05 spot=25627.65
+2025-11-10 11:06:23,123 INFO ai_trading: Saved market data at 2025-11-10 11:06:23 spot=25628.15
+2025-11-10 11:06:49,615 INFO ai_trading: Saved market data at 2025-11-10 11:06:49 spot=25627.65
+2025-11-10 11:06:57,132 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:07:27,823 INFO ai_trading: Saved market data at 2025-11-10 11:07:27 spot=25631.8
+2025-11-10 11:07:34,275 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:08:04,630 INFO ai_trading: Saved market data at 2025-11-10 11:08:04 spot=25631.8
+2025-11-10 11:08:11,077 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:08:41,263 INFO ai_trading: Saved market data at 2025-11-10 11:08:41 spot=25631.8
+2025-11-10 11:08:41,421 INFO ai_trading: Saved market data at 2025-11-10 11:08:41 spot=25631.8
+2025-11-10 11:08:56,294 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:09:26,661 INFO ai_trading: Saved market data at 2025-11-10 11:09:26 spot=25631.8
+2025-11-10 11:09:33,188 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:09:48,078 INFO ai_trading: Saved market data at 2025-11-10 11:09:48 spot=25622.15
+2025-11-10 11:09:54,982 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:10:03,544 INFO ai_trading: Saved market data at 2025-11-10 11:10:03 spot=25622.15
+2025-11-10 11:10:10,581 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:10:25,303 INFO ai_trading: Saved market data at 2025-11-10 11:10:25 spot=25622.15
+2025-11-10 11:10:32,089 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:10:40,928 INFO ai_trading: Saved market data at 2025-11-10 11:10:40 spot=25622.15
+2025-11-10 11:10:48,096 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:10:50,229 INFO ai_trading: Saved market data at 2025-11-10 11:10:50 spot=25622.15
+2025-11-10 11:11:02,455 INFO ai_trading: Saved market data at 2025-11-10 11:11:02 spot=25622.15
+2025-11-10 11:11:13,147 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:11:18,471 INFO ai_trading: Saved market data at 2025-11-10 11:11:18 spot=25622.15
+2025-11-10 11:11:26,055 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:11:43,495 INFO ai_trading: Saved market data at 2025-11-10 11:11:43 spot=25622.15
+2025-11-10 11:11:50,739 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:11:56,370 INFO ai_trading: Saved market data at 2025-11-10 11:11:56 spot=25622.15
+2025-11-10 11:12:03,106 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:12:21,070 INFO ai_trading: Saved market data at 2025-11-10 11:12:21 spot=25621.35
+2025-11-10 11:12:27,833 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:12:33,428 INFO ai_trading: Saved market data at 2025-11-10 11:12:33 spot=25621.35
+2025-11-10 11:12:58,169 INFO ai_trading: Saved market data at 2025-11-10 11:12:58 spot=25618.55
+2025-11-10 11:13:06,811 INFO ai_trading: Saved market data at 2025-11-10 11:13:06 spot=25622.15
+2025-11-10 11:13:26,478 INFO ai_trading: Saved market data at 2025-11-10 11:13:26 spot=25622.15
+2025-11-10 11:13:34,377 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:14:04,710 INFO ai_trading: Saved market data at 2025-11-10 11:14:04 spot=25618.55
+2025-11-10 11:14:11,355 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:14:41,721 INFO ai_trading: Saved market data at 2025-11-10 11:14:41 spot=25618.55
+2025-11-10 11:14:48,431 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:15:18,771 INFO ai_trading: Saved market data at 2025-11-10 11:15:18 spot=25623.9
+2025-11-10 11:15:25,666 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:15:25,963 INFO ai_trading: Saved market data at 2025-11-10 11:15:25 spot=25623.9
+2025-11-10 11:15:56,104 INFO ai_trading: Saved market data at 2025-11-10 11:15:56 spot=25623.9
+2025-11-10 11:16:03,212 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:16:33,646 INFO ai_trading: Saved market data at 2025-11-10 11:16:33 spot=25623.9
+2025-11-10 11:16:40,257 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:17:10,603 INFO ai_trading: Saved market data at 2025-11-10 11:17:10 spot=25623.9
+2025-11-10 11:17:13,504 INFO ai_trading: Saved market data at 2025-11-10 11:17:13 spot=25630.65
+2025-11-10 11:17:17,147 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:17:23,799 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:17:39,311 INFO ai_trading: Saved market data at 2025-11-10 11:17:39 spot=25630.65
+2025-11-10 11:17:47,513 INFO ai_trading: Saved market data at 2025-11-10 11:17:47 spot=25630.85
+2025-11-10 11:17:54,128 INFO ai_trading: Saved market data at 2025-11-10 11:17:54 spot=25630.85
+2025-11-10 11:17:59,365 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:18:06,209 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:18:29,735 INFO ai_trading: Saved market data at 2025-11-10 11:18:29 spot=25630.85
+2025-11-10 11:18:36,362 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:18:36,553 INFO ai_trading: Saved market data at 2025-11-10 11:18:36 spot=25630.85
+2025-11-10 11:18:43,613 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:19:06,685 INFO ai_trading: Saved market data at 2025-11-10 11:19:06 spot=25628.15
+2025-11-10 11:19:13,562 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:19:13,935 INFO ai_trading: Saved market data at 2025-11-10 11:19:13 spot=25628.15
+2025-11-10 11:19:20,797 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:19:43,876 INFO ai_trading: Saved market data at 2025-11-10 11:19:43 spot=25628.15
+2025-11-10 11:19:51,143 INFO ai_trading: Saved market data at 2025-11-10 11:19:51 spot=25628.15
+2025-11-10 11:19:51,368 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:19:53,319 INFO ai_trading: Saved market data at 2025-11-10 11:19:53 spot=25629.05
+2025-11-10 11:19:58,609 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:20:21,664 INFO ai_trading: Saved market data at 2025-11-10 11:20:21 spot=25628.15
+2025-11-10 11:20:28,963 INFO ai_trading: Saved market data at 2025-11-10 11:20:28 spot=25628.15
+2025-11-10 11:20:29,176 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:20:36,498 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:20:59,508 INFO ai_trading: Saved market data at 2025-11-10 11:20:59 spot=25629.05
+2025-11-10 11:21:05,941 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:21:06,850 INFO ai_trading: Saved market data at 2025-11-10 11:21:06 spot=25629.05
+2025-11-10 11:21:14,304 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:21:36,291 INFO ai_trading: Saved market data at 2025-11-10 11:21:36 spot=25629.05
+2025-11-10 11:21:43,210 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:21:44,665 INFO ai_trading: Saved market data at 2025-11-10 11:21:44 spot=25629.05
+2025-11-10 11:21:51,339 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:22:12,181 INFO ai_trading: Saved market data at 2025-11-10 11:22:12 spot=25633
+2025-11-10 11:22:13,599 INFO ai_trading: Saved market data at 2025-11-10 11:22:13 spot=25633
+2025-11-10 11:22:21,708 INFO ai_trading: Saved market data at 2025-11-10 11:22:21 spot=25633.6
+2025-11-10 11:22:30,844 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:23:01,197 INFO ai_trading: Saved market data at 2025-11-10 11:23:01 spot=25633
+2025-11-10 11:23:44,654 INFO ai_trading: Saved market data at 2025-11-10 11:23:44 spot=25633
+2025-11-10 11:24:24,310 INFO ai_trading: Saved market data at 2025-11-10 11:24:24 spot=25637.55
+2025-11-10 11:24:28,596 INFO ai_trading: Saved market data at 2025-11-10 11:24:28 spot=25637.55
+2025-11-10 11:24:44,104 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:25:14,427 INFO ai_trading: Saved market data at 2025-11-10 11:25:14 spot=25636.8
+2025-11-10 11:25:20,788 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:25:51,142 INFO ai_trading: Saved market data at 2025-11-10 11:25:51 spot=25637.8
+2025-11-10 11:25:58,336 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:26:28,666 INFO ai_trading: Saved market data at 2025-11-10 11:26:28 spot=25638.65
+2025-11-10 11:26:35,056 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:26:37,274 INFO ai_trading: Saved market data at 2025-11-10 11:26:37 spot=25638.65
+2025-11-10 11:26:50,249 INFO ai_trading: Saved market data at 2025-11-10 11:26:50 spot=25638.65
+2025-11-10 11:26:57,302 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:27:05,424 INFO ai_trading: Saved market data at 2025-11-10 11:27:05 spot=25638.65
+2025-11-10 11:27:11,880 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:27:27,642 INFO ai_trading: Saved market data at 2025-11-10 11:27:27 spot=25646.85
+2025-11-10 11:27:34,342 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:27:42,241 INFO ai_trading: Saved market data at 2025-11-10 11:27:42 spot=25637.8
+2025-11-10 11:27:48,579 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:28:04,683 INFO ai_trading: Saved market data at 2025-11-10 11:28:04 spot=25647.6
+2025-11-10 11:28:11,235 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:28:18,933 INFO ai_trading: Saved market data at 2025-11-10 11:28:18 spot=25647.6
+2025-11-10 11:28:25,416 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:28:41,695 INFO ai_trading: Saved market data at 2025-11-10 11:28:41 spot=25646.85
+2025-11-10 11:28:48,114 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:28:49,745 INFO ai_trading: Saved market data at 2025-11-10 11:28:49 spot=25646.85
+2025-11-10 11:28:56,020 INFO ai_trading: Saved market data at 2025-11-10 11:28:55 spot=25646.85
+2025-11-10 11:29:07,508 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:29:18,436 INFO ai_trading: Saved market data at 2025-11-10 11:29:18 spot=25646.9
+2025-11-10 11:29:25,125 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:29:37,959 INFO ai_trading: Saved market data at 2025-11-10 11:29:37 spot=25646.9
+2025-11-10 11:29:44,659 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:29:55,442 INFO ai_trading: Saved market data at 2025-11-10 11:29:55 spot=25646.9
+2025-11-10 11:30:15,044 INFO ai_trading: Saved market data at 2025-11-10 11:30:15 spot=25646.9
+2025-11-10 11:30:58,033 INFO ai_trading: Saved market data at 2025-11-10 11:30:57 spot=25646.9
+2025-11-10 11:31:01,485 INFO ai_trading: Saved market data at 2025-11-10 11:31:01 spot=25646.9
+2025-11-10 11:31:41,575 INFO ai_trading: Saved market data at 2025-11-10 11:31:41 spot=25646.9
+2025-11-10 11:31:49,131 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:32:19,490 INFO ai_trading: Saved market data at 2025-11-10 11:32:19 spot=25646.9
+2025-11-10 11:32:26,632 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:32:57,064 INFO ai_trading: Saved market data at 2025-11-10 11:32:57 spot=25646.8
+2025-11-10 11:33:03,669 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:33:34,163 INFO ai_trading: Saved market data at 2025-11-10 11:33:34 spot=25646.8
+2025-11-10 11:33:36,796 INFO ai_trading: Saved market data at 2025-11-10 11:33:36 spot=25644.4
+2025-11-10 11:33:41,050 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:34:11,404 INFO ai_trading: Saved market data at 2025-11-10 11:34:11 spot=25644.4
+2025-11-10 11:34:17,137 INFO ai_trading: Saved market data at 2025-11-10 11:34:17 spot=25644.4
+2025-11-10 11:34:18,303 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:34:24,758 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:34:48,728 INFO ai_trading: Saved market data at 2025-11-10 11:34:48 spot=25644.4
+2025-11-10 11:34:54,974 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:34:55,120 INFO ai_trading: Saved market data at 2025-11-10 11:34:55 spot=25644.4
+2025-11-10 11:35:01,549 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:35:25,427 INFO ai_trading: Saved market data at 2025-11-10 11:35:25 spot=25644.4
+2025-11-10 11:35:31,886 INFO ai_trading: Saved market data at 2025-11-10 11:35:31 spot=25644.4
+2025-11-10 11:35:31,994 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:35:38,498 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:35:53,278 INFO ai_trading: Saved market data at 2025-11-10 11:35:53 spot=25642.75
+2025-11-10 11:36:02,362 INFO ai_trading: Saved market data at 2025-11-10 11:36:02 spot=25642.75
+2025-11-10 11:36:08,852 INFO ai_trading: Saved market data at 2025-11-10 11:36:08 spot=25642.75
+2025-11-10 11:36:14,119 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:36:44,543 INFO ai_trading: Saved market data at 2025-11-10 11:36:44 spot=25642.75
+2025-11-10 11:37:27,022 INFO ai_trading: Saved market data at 2025-11-10 11:37:26 spot=25642.75
+2025-11-10 11:38:07,874 INFO ai_trading: Saved market data at 2025-11-10 11:38:07 spot=25639.25
+2025-11-10 11:38:11,433 INFO ai_trading: Saved market data at 2025-11-10 11:38:11 spot=25639.25
+2025-11-10 11:38:27,611 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:38:57,973 INFO ai_trading: Saved market data at 2025-11-10 11:38:57 spot=25639.25
+2025-11-10 11:39:04,809 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:39:35,289 INFO ai_trading: Saved market data at 2025-11-10 11:39:35 spot=25642.85
+2025-11-10 11:39:42,121 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:40:12,471 INFO ai_trading: Saved market data at 2025-11-10 11:40:12 spot=25642.85
+2025-11-10 11:40:19,644 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:40:21,521 INFO ai_trading: Saved market data at 2025-11-10 11:40:21 spot=25642.85
+2025-11-10 11:40:32,489 INFO ai_trading: Saved market data at 2025-11-10 11:40:32 spot=25642.85
+2025-11-10 11:40:43,548 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:40:49,996 INFO ai_trading: Saved market data at 2025-11-10 11:40:49 spot=25642.85
+2025-11-10 11:40:56,747 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:41:13,904 INFO ai_trading: Saved market data at 2025-11-10 11:41:13 spot=25639.65
+2025-11-10 11:41:20,403 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:41:27,079 INFO ai_trading: Saved market data at 2025-11-10 11:41:27 spot=25642.85
+2025-11-10 11:41:33,828 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:41:50,761 INFO ai_trading: Saved market data at 2025-11-10 11:41:50 spot=25639.65
+2025-11-10 11:41:57,071 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:42:04,178 INFO ai_trading: Saved market data at 2025-11-10 11:42:04 spot=25639.65
+2025-11-10 11:42:10,136 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:42:27,391 INFO ai_trading: Saved market data at 2025-11-10 11:42:27 spot=25639.65
+2025-11-10 11:42:33,467 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:42:37,232 INFO ai_trading: Saved market data at 2025-11-10 11:42:37 spot=25639.65
+2025-11-10 11:42:40,475 INFO ai_trading: Saved market data at 2025-11-10 11:42:40 spot=25636.15
+2025-11-10 11:42:57,694 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:43:03,792 INFO ai_trading: Saved market data at 2025-11-10 11:43:03 spot=25636.15
+2025-11-10 11:43:10,052 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:43:28,049 INFO ai_trading: Saved market data at 2025-11-10 11:43:28 spot=25636.15
+2025-11-10 11:43:34,604 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:43:40,442 INFO ai_trading: Saved market data at 2025-11-10 11:43:40 spot=25634.45
+2025-11-10 11:43:47,160 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:44:04,985 INFO ai_trading: Saved market data at 2025-11-10 11:44:04 spot=25634.45
+2025-11-10 11:44:11,485 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:44:17,476 INFO ai_trading: Saved market data at 2025-11-10 11:44:17 spot=25634.45
+2025-11-10 11:44:23,703 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:44:41,827 INFO ai_trading: Saved market data at 2025-11-10 11:44:41 spot=25634.4
+2025-11-10 11:44:48,056 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:44:52,219 INFO ai_trading: Saved market data at 2025-11-10 11:44:52 spot=25634.4
+2025-11-10 11:44:54,036 INFO ai_trading: Saved market data at 2025-11-10 11:44:53 spot=25634.4
+2025-11-10 11:45:09,618 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:45:18,402 INFO ai_trading: Saved market data at 2025-11-10 11:45:18 spot=25634.4
+2025-11-10 11:45:24,842 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:45:40,003 INFO ai_trading: Saved market data at 2025-11-10 11:45:39 spot=25634.45
+2025-11-10 11:45:46,657 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:45:55,252 INFO ai_trading: Saved market data at 2025-11-10 11:45:55 spot=25634.45
+2025-11-10 11:46:01,787 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:46:16,985 INFO ai_trading: Saved market data at 2025-11-10 11:46:16 spot=25632.65
+2025-11-10 11:46:23,613 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:46:32,135 INFO ai_trading: Saved market data at 2025-11-10 11:46:32 spot=25632.65
+2025-11-10 11:46:38,706 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:46:53,943 INFO ai_trading: Saved market data at 2025-11-10 11:46:53 spot=25632.65
+2025-11-10 11:47:00,441 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:47:04,143 INFO ai_trading: Saved market data at 2025-11-10 11:47:04 spot=25632.65
+2025-11-10 11:47:09,102 INFO ai_trading: Saved market data at 2025-11-10 11:47:09 spot=25632.65
+2025-11-10 11:47:23,308 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:47:30,759 INFO ai_trading: Saved market data at 2025-11-10 11:47:30 spot=25632.65
+2025-11-10 11:47:37,223 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:47:53,642 INFO ai_trading: Saved market data at 2025-11-10 11:47:53 spot=25638.2
+2025-11-10 11:48:00,221 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:48:07,542 INFO ai_trading: Saved market data at 2025-11-10 11:48:07 spot=25639
+2025-11-10 11:48:14,075 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:48:30,583 INFO ai_trading: Saved market data at 2025-11-10 11:48:30 spot=25639
+2025-11-10 11:48:38,521 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:48:44,467 INFO ai_trading: Saved market data at 2025-11-10 11:48:44 spot=25638.2
+2025-11-10 11:48:51,454 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:49:09,092 INFO ai_trading: Saved market data at 2025-11-10 11:49:09 spot=25634.4
+2025-11-10 11:49:15,635 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:49:17,508 INFO ai_trading: Saved market data at 2025-11-10 11:49:17 spot=25639
+2025-11-10 11:49:21,809 INFO ai_trading: Saved market data at 2025-11-10 11:49:21 spot=25634.4
+2025-11-10 11:49:37,401 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:49:46,025 INFO ai_trading: Saved market data at 2025-11-10 11:49:45 spot=25634.4
+2025-11-10 11:49:52,750 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:50:07,724 INFO ai_trading: Saved market data at 2025-11-10 11:50:07 spot=25634.4
+2025-11-10 11:50:14,002 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:50:23,158 INFO ai_trading: Saved market data at 2025-11-10 11:50:23 spot=25634.4
+2025-11-10 11:50:44,338 INFO ai_trading: Saved market data at 2025-11-10 11:50:44 spot=25634.4
+2025-11-10 11:51:15,802 INFO ai_trading: Saved market data at 2025-11-10 11:51:15 spot=25630.75
+2025-11-10 11:51:31,427 INFO ai_trading: Saved market data at 2025-11-10 11:51:31 spot=25634.4
+2025-11-10 11:51:56,177 INFO ai_trading: Saved market data at 2025-11-10 11:51:56 spot=25630.75
+2025-11-10 11:52:04,024 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:52:34,392 INFO ai_trading: Saved market data at 2025-11-10 11:52:34 spot=25631.1
+2025-11-10 11:52:41,046 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:53:11,384 INFO ai_trading: Saved market data at 2025-11-10 11:53:11 spot=25630.75
+2025-11-10 11:53:18,272 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:53:48,641 INFO ai_trading: Saved market data at 2025-11-10 11:53:48 spot=25633.7
+2025-11-10 11:53:49,441 INFO ai_trading: Saved market data at 2025-11-10 11:53:49 spot=25630.75
+2025-11-10 11:53:55,069 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:54:25,449 INFO ai_trading: Saved market data at 2025-11-10 11:54:25 spot=25633.7
+2025-11-10 11:54:32,793 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:54:56,873 INFO ai_trading: Saved market data at 2025-11-10 11:54:56 spot=25633.7
+2025-11-10 11:55:03,165 INFO ai_trading: Saved market data at 2025-11-10 11:55:03 spot=25633.7
+2025-11-10 11:55:03,733 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:55:34,064 INFO ai_trading: Saved market data at 2025-11-10 11:55:34 spot=25629.1
+2025-11-10 11:55:53,389 INFO ai_trading: Saved market data at 2025-11-10 11:55:53 spot=25629.1
+2025-11-10 11:56:08,822 INFO ai_trading: Saved market data at 2025-11-10 11:56:08 spot=25629.1
+2025-11-10 11:56:33,288 INFO ai_trading: Saved market data at 2025-11-10 11:56:33 spot=25629.1
+2025-11-10 11:56:40,467 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:57:10,832 INFO ai_trading: Saved market data at 2025-11-10 11:57:10 spot=25629.1
+2025-11-10 11:57:16,911 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:57:47,322 INFO ai_trading: Saved market data at 2025-11-10 11:57:47 spot=25629.1
+2025-11-10 11:57:53,664 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:58:21,230 INFO ai_trading: Saved market data at 2025-11-10 11:58:21 spot=25633.3
+2025-11-10 11:58:23,988 INFO ai_trading: Saved market data at 2025-11-10 11:58:23 spot=25633.3
+2025-11-10 11:58:42,815 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:59:13,186 INFO ai_trading: Saved market data at 2025-11-10 11:59:13 spot=25633.3
+2025-11-10 11:59:19,398 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:59:43,378 INFO ai_trading: Saved market data at 2025-11-10 11:59:43 spot=25625.85
+2025-11-10 11:59:49,369 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 11:59:49,753 INFO ai_trading: Saved market data at 2025-11-10 11:59:49 spot=25625.85
+2025-11-10 12:00:19,693 INFO ai_trading: Saved market data at 2025-11-10 12:00:19 spot=25625.85
+2025-11-10 12:00:35,827 INFO ai_trading: Saved market data at 2025-11-10 12:00:35 spot=25625.85
+2025-11-10 12:00:38,161 INFO ai_trading: Saved market data at 2025-11-10 12:00:38 spot=25625.85
+2025-11-10 12:01:02,852 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:01:33,209 INFO ai_trading: Saved market data at 2025-11-10 12:01:33 spot=25625.85
+2025-11-10 12:02:21,165 INFO ai_trading: Saved market data at 2025-11-10 12:02:21 spot=25623.55
+2025-11-10 12:02:57,406 INFO ai_trading: Saved market data at 2025-11-10 12:02:57 spot=25630.55
+2025-11-10 12:03:04,782 INFO ai_trading: Saved market data at 2025-11-10 12:03:04 spot=25630.55
+2025-11-10 12:03:19,564 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:03:49,888 INFO ai_trading: Saved market data at 2025-11-10 12:03:49 spot=25630.55
+2025-11-10 12:03:56,516 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:04:26,912 INFO ai_trading: Saved market data at 2025-11-10 12:04:26 spot=25630.55
+2025-11-10 12:04:32,252 INFO ai_trading: Saved market data at 2025-11-10 12:04:32 spot=25630.55
+2025-11-10 12:04:34,393 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:05:04,728 INFO ai_trading: Saved market data at 2025-11-10 12:05:04 spot=25630.55
+2025-11-10 12:05:13,005 INFO ai_trading: Saved market data at 2025-11-10 12:05:12 spot=25627.6
+2025-11-10 12:05:48,436 INFO ai_trading: Saved market data at 2025-11-10 12:05:48 spot=25627.6
+2025-11-10 12:05:56,940 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:06:27,277 INFO ai_trading: Saved market data at 2025-11-10 12:06:27 spot=25627.6
+2025-11-10 12:06:34,547 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:07:04,892 INFO ai_trading: Saved market data at 2025-11-10 12:07:04 spot=25626.7
+2025-11-10 12:07:11,639 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:07:33,484 INFO ai_trading: Saved market data at 2025-11-10 12:07:33 spot=25626.7
+2025-11-10 12:07:41,995 INFO ai_trading: Saved market data at 2025-11-10 12:07:41 spot=25626.7
+2025-11-10 12:08:37,549 INFO ai_trading: Saved market data at 2025-11-10 12:08:37 spot=25622.9
+2025-11-10 12:08:55,373 INFO ai_trading: Saved market data at 2025-11-10 12:08:55 spot=25622.9
+2025-11-10 12:09:20,048 INFO ai_trading: Saved market data at 2025-11-10 12:09:20 spot=25622.9
+2025-11-10 12:09:47,330 INFO ai_trading: Saved market data at 2025-11-10 12:09:47 spot=25623
+2025-11-10 12:10:01,955 INFO ai_trading: Saved market data at 2025-11-10 12:10:01 spot=25623
+2025-11-10 12:10:09,767 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:10:40,128 INFO ai_trading: Saved market data at 2025-11-10 12:10:40 spot=25622.3
+2025-11-10 12:10:47,195 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:11:17,552 INFO ai_trading: Saved market data at 2025-11-10 12:11:17 spot=25622.3
+2025-11-10 12:11:24,371 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:11:54,793 INFO ai_trading: Saved market data at 2025-11-10 12:11:54 spot=25626.2
+2025-11-10 12:12:00,894 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:12:00,993 INFO ai_trading: Saved market data at 2025-11-10 12:12:00 spot=25626.2
+2025-11-10 12:12:31,244 INFO ai_trading: Saved market data at 2025-11-10 12:12:31 spot=25626.2
+2025-11-10 12:12:37,602 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:13:07,950 INFO ai_trading: Saved market data at 2025-11-10 12:13:07 spot=25626.2
+2025-11-10 12:13:09,951 INFO ai_trading: Saved market data at 2025-11-10 12:13:09 spot=25626.55
+2025-11-10 12:13:14,016 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:13:44,350 INFO ai_trading: Saved market data at 2025-11-10 12:13:44 spot=25626.55
+2025-11-10 12:14:13,907 INFO ai_trading: Saved market data at 2025-11-10 12:14:13 spot=25628.9
+2025-11-10 12:14:28,657 INFO ai_trading: Saved market data at 2025-11-10 12:14:28 spot=25628.9
+2025-11-10 12:14:35,090 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:15:05,489 INFO ai_trading: Saved market data at 2025-11-10 12:15:05 spot=25626.55
+2025-11-10 12:15:12,038 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:15:42,397 INFO ai_trading: Saved market data at 2025-11-10 12:15:42 spot=25632.65
+2025-11-10 12:15:47,957 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:16:18,387 INFO ai_trading: Saved market data at 2025-11-10 12:16:18 spot=25632.65
+2025-11-10 12:16:27,330 INFO ai_trading: Saved market data at 2025-11-10 12:16:27 spot=25632.65
+2025-11-10 12:17:05,662 INFO ai_trading: Saved market data at 2025-11-10 12:17:05 spot=25632.65
+2025-11-10 12:17:12,823 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:17:33,661 INFO ai_trading: Saved market data at 2025-11-10 12:17:33 spot=25632.65
+2025-11-10 12:17:40,023 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:17:43,227 INFO ai_trading: Saved market data at 2025-11-10 12:17:43 spot=25632.65
+2025-11-10 12:17:49,750 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:18:10,351 INFO ai_trading: Saved market data at 2025-11-10 12:18:10 spot=25629.15
+2025-11-10 12:18:20,186 INFO ai_trading: Saved market data at 2025-11-10 12:18:20 spot=25629.15
+2025-11-10 12:18:47,809 INFO ai_trading: Saved market data at 2025-11-10 12:18:47 spot=25627.5
+2025-11-10 12:19:07,317 INFO ai_trading: Saved market data at 2025-11-10 12:19:07 spot=25627.5
+2025-11-10 12:19:54,850 INFO ai_trading: Saved market data at 2025-11-10 12:19:54 spot=25626.35
+2025-11-10 12:20:39,732 INFO ai_trading: Saved market data at 2025-11-10 12:20:39 spot=25626.35
+2025-11-10 12:21:06,573 INFO ai_trading: Saved market data at 2025-11-10 12:21:06 spot=25627.5
+2025-11-10 12:21:25,381 INFO ai_trading: Saved market data at 2025-11-10 12:21:25 spot=25627.5
+2025-11-10 12:21:31,944 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:22:02,305 INFO ai_trading: Saved market data at 2025-11-10 12:22:02 spot=25627.5
+2025-11-10 12:22:08,352 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:22:27,579 INFO ai_trading: Saved market data at 2025-11-10 12:22:27 spot=25628.9
+2025-11-10 12:22:33,576 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:22:38,687 INFO ai_trading: Saved market data at 2025-11-10 12:22:38 spot=25628.9
+2025-11-10 12:23:03,928 INFO ai_trading: Saved market data at 2025-11-10 12:23:03 spot=25627.25
+2025-11-10 12:23:18,453 INFO ai_trading: Saved market data at 2025-11-10 12:23:18 spot=25628.15
+2025-11-10 12:23:28,363 INFO ai_trading: Saved market data at 2025-11-10 12:23:28 spot=25628.15
+2025-11-10 12:24:16,245 INFO ai_trading: Saved market data at 2025-11-10 12:24:16 spot=25627.25
+2025-11-10 12:24:56,344 INFO ai_trading: Saved market data at 2025-11-10 12:24:56 spot=25625.6
+2025-11-10 12:25:30,234 INFO ai_trading: Saved market data at 2025-11-10 12:25:30 spot=25625.6
+2025-11-10 12:25:42,518 INFO ai_trading: Saved market data at 2025-11-10 12:25:42 spot=25625.6
+2025-11-10 12:25:49,309 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:26:19,684 INFO ai_trading: Saved market data at 2025-11-10 12:26:19 spot=25635
+2025-11-10 12:26:26,421 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:26:56,791 INFO ai_trading: Saved market data at 2025-11-10 12:26:56 spot=25635
+2025-11-10 12:27:02,935 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:27:16,070 INFO ai_trading: Saved market data at 2025-11-10 12:27:16 spot=25637.7
+2025-11-10 12:27:22,471 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:27:33,387 INFO ai_trading: Saved market data at 2025-11-10 12:27:33 spot=25637.7
+2025-11-10 12:27:42,288 INFO ai_trading: Saved market data at 2025-11-10 12:27:42 spot=25637.7
+2025-11-10 12:27:52,805 INFO ai_trading: Saved market data at 2025-11-10 12:27:52 spot=25637.7
+2025-11-10 12:28:10,088 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:28:22,837 INFO ai_trading: Saved market data at 2025-11-10 12:28:22 spot=25637.7
+2025-11-10 12:28:40,411 INFO ai_trading: Saved market data at 2025-11-10 12:28:40 spot=25636.9
+2025-11-10 12:29:09,694 INFO ai_trading: Saved market data at 2025-11-10 12:29:09 spot=25636
+2025-11-10 12:29:48,867 INFO ai_trading: Saved market data at 2025-11-10 12:29:48 spot=25636.6
+2025-11-10 12:30:04,617 INFO ai_trading: Saved market data at 2025-11-10 12:30:04 spot=25636
+2025-11-10 12:30:29,275 INFO ai_trading: Saved market data at 2025-11-10 12:30:29 spot=25636.6
+2025-11-10 12:30:35,673 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:31:06,033 INFO ai_trading: Saved market data at 2025-11-10 12:31:05 spot=25633.95
+2025-11-10 12:31:12,435 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:31:42,830 INFO ai_trading: Saved market data at 2025-11-10 12:31:42 spot=25633.95
+2025-11-10 12:31:48,678 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:32:19,052 INFO ai_trading: Saved market data at 2025-11-10 12:32:19 spot=25633.95
+2025-11-10 12:32:21,218 INFO ai_trading: Saved market data at 2025-11-10 12:32:21 spot=25633.95
+2025-11-10 12:32:24,854 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:32:52,801 INFO ai_trading: Saved market data at 2025-11-10 12:32:52 spot=25633.95
+2025-11-10 12:32:55,185 INFO ai_trading: Saved market data at 2025-11-10 12:32:55 spot=25633.95
+2025-11-10 12:32:58,746 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:33:29,109 INFO ai_trading: Saved market data at 2025-11-10 12:33:29 spot=25640
+2025-11-10 12:33:45,351 INFO ai_trading: Saved market data at 2025-11-10 12:33:45 spot=25631.8
+2025-11-10 12:34:24,717 INFO ai_trading: Saved market data at 2025-11-10 12:34:24 spot=25631.8
+2025-11-10 12:34:34,709 INFO ai_trading: Saved market data at 2025-11-10 12:34:34 spot=25631.8
+2025-11-10 12:35:07,652 INFO ai_trading: Saved market data at 2025-11-10 12:35:07 spot=25631.8
+2025-11-10 12:35:13,829 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:35:44,301 INFO ai_trading: Saved market data at 2025-11-10 12:35:44 spot=25635.45
+2025-11-10 12:35:50,283 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:36:20,608 INFO ai_trading: Saved market data at 2025-11-10 12:36:20 spot=25635.45
+2025-11-10 12:36:51,449 INFO ai_trading: Saved market data at 2025-11-10 12:36:51 spot=25634.6
+2025-11-10 12:37:06,182 INFO ai_trading: Saved market data at 2025-11-10 12:37:06 spot=25634.6
+2025-11-10 12:37:39,934 INFO ai_trading: Saved market data at 2025-11-10 12:37:39 spot=25634.35
+2025-11-10 12:37:53,668 INFO ai_trading: Saved market data at 2025-11-10 12:37:53 spot=25634.6
+2025-11-10 12:38:35,649 INFO ai_trading: Saved market data at 2025-11-10 12:38:35 spot=25634.6
+2025-11-10 12:39:04,471 INFO ai_trading: Saved market data at 2025-11-10 12:39:04 spot=25634.6
+2025-11-10 12:39:15,279 INFO ai_trading: Saved market data at 2025-11-10 12:39:15 spot=25636
+2025-11-10 12:39:21,409 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:39:51,811 INFO ai_trading: Saved market data at 2025-11-10 12:39:51 spot=25636
+2025-11-10 12:40:37,453 INFO ai_trading: Saved market data at 2025-11-10 12:40:37 spot=25636.35
+2025-11-10 12:41:14,469 INFO ai_trading: Saved market data at 2025-11-10 12:41:14 spot=25636.35
+2025-11-10 12:41:20,687 INFO ai_trading: Saved market data at 2025-11-10 12:41:20 spot=25636.35
+2025-11-10 12:41:31,894 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:41:51,527 INFO ai_trading: Saved market data at 2025-11-10 12:41:51 spot=25636.35
+2025-11-10 12:42:02,286 INFO ai_trading: Saved market data at 2025-11-10 12:42:02 spot=25638.95
+2025-11-10 12:42:51,197 INFO ai_trading: Saved market data at 2025-11-10 12:42:51 spot=25638.95
+2025-11-10 12:43:25,962 INFO ai_trading: Saved market data at 2025-11-10 12:43:25 spot=25638.25
+2025-11-10 12:43:36,904 INFO ai_trading: Saved market data at 2025-11-10 12:43:36 spot=25638.95
+2025-11-10 12:44:12,135 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:44:42,552 INFO ai_trading: Saved market data at 2025-11-10 12:44:42 spot=25637.4
+2025-11-10 12:45:34,761 INFO ai_trading: Saved market data at 2025-11-10 12:45:34 spot=25641.3
+2025-11-10 12:46:05,887 INFO ai_trading: Saved market data at 2025-11-10 12:46:05 spot=25641.8
+2025-11-10 12:46:09,413 INFO ai_trading: Saved market data at 2025-11-10 12:46:09 spot=25641.3
+2025-11-10 12:46:18,814 INFO ai_trading: Saved market data at 2025-11-10 12:46:18 spot=25641.8
+2025-11-10 12:47:32,117 INFO ai_trading: Saved market data at 2025-11-10 12:47:32 spot=25645.5
+2025-11-10 12:48:17,974 INFO ai_trading: Saved market data at 2025-11-10 12:48:17 spot=25645.5
+2025-11-10 12:48:23,899 INFO ai_trading: Saved market data at 2025-11-10 12:48:23 spot=25645.5
+2025-11-10 12:48:59,198 INFO ai_trading: Saved market data at 2025-11-10 12:48:59 spot=25645.5
+2025-11-10 12:49:06,671 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:49:37,006 INFO ai_trading: Saved market data at 2025-11-10 12:49:36 spot=25641.85
+2025-11-10 12:49:43,593 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:50:13,946 INFO ai_trading: Saved market data at 2025-11-10 12:50:13 spot=25641.85
+2025-11-10 12:50:42,346 INFO ai_trading: Saved market data at 2025-11-10 12:50:42 spot=25641.85
+2025-11-10 12:50:43,230 INFO ai_trading: Saved market data at 2025-11-10 12:50:43 spot=25641.85
+2025-11-10 12:51:04,297 INFO ai_trading: Saved market data at 2025-11-10 12:51:04 spot=25641.85
+2025-11-10 12:52:01,443 INFO ai_trading: Saved market data at 2025-11-10 12:52:01 spot=25646.4
+2025-11-10 12:52:43,683 INFO ai_trading: Saved market data at 2025-11-10 12:52:43 spot=25646.2
+2025-11-10 12:52:57,350 INFO ai_trading: Saved market data at 2025-11-10 12:52:57 spot=25646.2
+2025-11-10 12:53:28,115 INFO ai_trading: Saved market data at 2025-11-10 12:53:28 spot=25646.2
+2025-11-10 12:53:35,163 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:54:05,522 INFO ai_trading: Saved market data at 2025-11-10 12:54:05 spot=25646.2
+2025-11-10 12:54:52,371 INFO ai_trading: Saved market data at 2025-11-10 12:54:52 spot=25646.2
+2025-11-10 12:55:11,629 INFO ai_trading: Saved market data at 2025-11-10 12:55:11 spot=25646.2
+2025-11-10 12:55:18,305 INFO ai_trading: Saved market data at 2025-11-10 12:55:18 spot=25646.6
+2025-11-10 12:55:33,863 INFO ai_trading: Saved market data at 2025-11-10 12:55:33 spot=25646.6
+2025-11-10 12:55:34,288 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:56:04,612 INFO ai_trading: Saved market data at 2025-11-10 12:56:04 spot=25646.6
+2025-11-10 12:56:24,420 INFO ai_trading: Saved market data at 2025-11-10 12:56:24 spot=25646.6
+2025-11-10 12:57:10,684 INFO ai_trading: Saved market data at 2025-11-10 12:57:10 spot=25648.65
+2025-11-10 12:57:29,660 INFO ai_trading: Saved market data at 2025-11-10 12:57:29 spot=25644.8
+2025-11-10 12:57:53,818 INFO ai_trading: Saved market data at 2025-11-10 12:57:53 spot=25648.65
+2025-11-10 12:58:00,796 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:58:31,133 INFO ai_trading: Saved market data at 2025-11-10 12:58:31 spot=25644.8
+2025-11-10 12:58:37,377 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 12:59:07,733 INFO ai_trading: Saved market data at 2025-11-10 12:59:07 spot=25650
+2025-11-10 12:59:50,399 INFO ai_trading: Saved market data at 2025-11-10 12:59:50 spot=25649.15
+2025-11-10 12:59:58,774 INFO ai_trading: Saved market data at 2025-11-10 12:59:58 spot=25649.15
+2025-11-10 13:00:08,232 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:00:19,332 INFO ai_trading: Saved market data at 2025-11-10 13:00:19 spot=25649.15
+2025-11-10 13:00:38,607 INFO ai_trading: Saved market data at 2025-11-10 13:00:38 spot=25649.15
+2025-11-10 13:01:21,789 INFO ai_trading: Saved market data at 2025-11-10 13:01:21 spot=25650
+2025-11-10 13:02:02,021 INFO ai_trading: Saved market data at 2025-11-10 13:02:01 spot=25649.15
+2025-11-10 13:02:02,579 INFO ai_trading: Saved market data at 2025-11-10 13:02:02 spot=25650
+2025-11-10 13:02:46,238 INFO ai_trading: Saved market data at 2025-11-10 13:02:46 spot=25649.55
+2025-11-10 13:02:53,210 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:03:23,565 INFO ai_trading: Saved market data at 2025-11-10 13:03:23 spot=25650.5
+2025-11-10 13:04:13,239 INFO ai_trading: Saved market data at 2025-11-10 13:04:13 spot=25650.5
+2025-11-10 13:04:28,047 INFO ai_trading: Saved market data at 2025-11-10 13:04:28 spot=25650.5
+2025-11-10 13:04:42,130 INFO ai_trading: Saved market data at 2025-11-10 13:04:42 spot=25650.5
+2025-11-10 13:04:49,245 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:04:55,905 INFO ai_trading: Saved market data at 2025-11-10 13:04:55 spot=25650.5
+2025-11-10 13:05:19,563 INFO ai_trading: Saved market data at 2025-11-10 13:05:19 spot=25650.5
+2025-11-10 13:05:44,696 INFO ai_trading: Saved market data at 2025-11-10 13:05:44 spot=25650.5
+2025-11-10 13:06:24,569 INFO ai_trading: Saved market data at 2025-11-10 13:06:24 spot=25649
+2025-11-10 13:06:39,503 INFO ai_trading: Saved market data at 2025-11-10 13:06:39 spot=25642.4
+2025-11-10 13:07:16,668 INFO ai_trading: Saved market data at 2025-11-10 13:07:16 spot=25642.4
+2025-11-10 13:07:24,895 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:07:55,276 INFO ai_trading: Saved market data at 2025-11-10 13:07:55 spot=25642.4
+2025-11-10 13:08:45,557 INFO ai_trading: Saved market data at 2025-11-10 13:08:45 spot=25642.4
+2025-11-10 13:09:01,448 INFO ai_trading: Saved market data at 2025-11-10 13:09:01 spot=25642.4
+2025-11-10 13:09:27,994 INFO ai_trading: Saved market data at 2025-11-10 13:09:27 spot=25635.5
+2025-11-10 13:09:36,029 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:09:36,733 INFO ai_trading: Saved market data at 2025-11-10 13:09:36 spot=25635.5
+2025-11-10 13:09:43,950 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:10:06,432 INFO ai_trading: Saved market data at 2025-11-10 13:10:06 spot=25635.5
+2025-11-10 13:10:14,267 INFO ai_trading: Saved market data at 2025-11-10 13:10:14 spot=25635.5
+2025-11-10 13:10:54,873 INFO ai_trading: Saved market data at 2025-11-10 13:10:54 spot=25635.5
+2025-11-10 13:11:18,515 INFO ai_trading: Saved market data at 2025-11-10 13:11:18 spot=25638.75
+2025-11-10 13:11:40,750 INFO ai_trading: Saved market data at 2025-11-10 13:11:40 spot=25638.75
+2025-11-10 13:12:04,652 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:12:34,992 INFO ai_trading: Saved market data at 2025-11-10 13:12:34 spot=25638.75
+2025-11-10 13:13:21,973 INFO ai_trading: Saved market data at 2025-11-10 13:13:21 spot=25637
+2025-11-10 13:13:58,506 INFO ai_trading: Saved market data at 2025-11-10 13:13:58 spot=25634.95
+2025-11-10 13:14:04,306 INFO ai_trading: Saved market data at 2025-11-10 13:14:04 spot=25635.3
+2025-11-10 13:14:17,786 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:14:36,831 INFO ai_trading: Saved market data at 2025-11-10 13:14:36 spot=25634.95
+2025-11-10 13:14:48,157 INFO ai_trading: Saved market data at 2025-11-10 13:14:48 spot=25635.3
+2025-11-10 13:15:39,396 INFO ai_trading: Saved market data at 2025-11-10 13:15:39 spot=25636.6
+2025-11-10 13:16:12,978 INFO ai_trading: Saved market data at 2025-11-10 13:16:12 spot=25636.6
+2025-11-10 13:16:20,096 INFO ai_trading: Saved market data at 2025-11-10 13:16:20 spot=25636.6
+2025-11-10 13:16:26,965 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:16:57,386 INFO ai_trading: Saved market data at 2025-11-10 13:16:57 spot=25636.6
+2025-11-10 13:17:03,257 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:17:33,610 INFO ai_trading: Saved market data at 2025-11-10 13:17:33 spot=25636
+2025-11-10 13:18:20,461 INFO ai_trading: Saved market data at 2025-11-10 13:18:20 spot=25634.05
+2025-11-10 13:18:22,086 INFO ai_trading: Saved market data at 2025-11-10 13:18:22 spot=25634.05
+2025-11-10 13:18:56,036 INFO ai_trading: Saved market data at 2025-11-10 13:18:56 spot=25635
+2025-11-10 13:19:02,333 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:19:02,477 INFO ai_trading: Saved market data at 2025-11-10 13:19:02 spot=25635
+2025-11-10 13:19:32,726 INFO ai_trading: Saved market data at 2025-11-10 13:19:32 spot=25635
+2025-11-10 13:19:48,993 INFO ai_trading: Saved market data at 2025-11-10 13:19:48 spot=25634.1
+2025-11-10 13:20:33,766 INFO ai_trading: Saved market data at 2025-11-10 13:20:33 spot=25634.1
+2025-11-10 13:20:44,076 INFO ai_trading: Saved market data at 2025-11-10 13:20:44 spot=25634.1
+2025-11-10 13:21:15,024 INFO ai_trading: Saved market data at 2025-11-10 13:21:14 spot=25634.1
+2025-11-10 13:22:06,531 INFO ai_trading: Saved market data at 2025-11-10 13:22:06 spot=25632.65
+2025-11-10 13:22:50,838 INFO ai_trading: Saved market data at 2025-11-10 13:22:50 spot=25632.2
+2025-11-10 13:22:55,805 INFO ai_trading: Saved market data at 2025-11-10 13:22:55 spot=25632.65
+2025-11-10 13:23:31,478 INFO ai_trading: Saved market data at 2025-11-10 13:23:31 spot=25625.15
+2025-11-10 13:23:37,601 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:23:45,812 INFO ai_trading: Saved market data at 2025-11-10 13:23:45 spot=25625.15
+2025-11-10 13:23:51,607 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:24:07,953 INFO ai_trading: Saved market data at 2025-11-10 13:24:07 spot=25625.15
+2025-11-10 13:24:13,732 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:24:21,953 INFO ai_trading: Saved market data at 2025-11-10 13:24:21 spot=25625
+2025-11-10 13:24:28,002 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:24:44,069 INFO ai_trading: Saved market data at 2025-11-10 13:24:44 spot=25625
+2025-11-10 13:24:58,354 INFO ai_trading: Saved market data at 2025-11-10 13:24:58 spot=25625
+2025-11-10 13:25:12,069 INFO ai_trading: Saved market data at 2025-11-10 13:25:12 spot=25625
+2025-11-10 13:25:31,521 INFO ai_trading: Saved market data at 2025-11-10 13:25:31 spot=25632
+2025-11-10 13:25:38,025 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:26:08,361 INFO ai_trading: Saved market data at 2025-11-10 13:26:08 spot=25632
+2025-11-10 13:26:14,413 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:26:44,776 INFO ai_trading: Saved market data at 2025-11-10 13:26:44 spot=25632
+2025-11-10 13:26:50,908 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:27:21,301 INFO ai_trading: Saved market data at 2025-11-10 13:27:21 spot=25636.6
+2025-11-10 13:27:27,081 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:27:27,268 INFO ai_trading: Saved market data at 2025-11-10 13:27:27 spot=25636.6
+2025-11-10 13:27:57,534 INFO ai_trading: Saved market data at 2025-11-10 13:27:57 spot=25636.6
+2025-11-10 13:28:05,279 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:28:35,624 INFO ai_trading: Saved market data at 2025-11-10 13:28:35 spot=25636.6
+2025-11-10 13:28:41,882 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:29:12,323 INFO ai_trading: Saved market data at 2025-11-10 13:29:12 spot=25636.6
+2025-11-10 13:29:12,848 INFO ai_trading: Saved market data at 2025-11-10 13:29:12 spot=25636.6
+2025-11-10 13:29:18,485 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:29:41,599 INFO ai_trading: Saved market data at 2025-11-10 13:29:41 spot=25636.05
+2025-11-10 13:29:48,966 INFO ai_trading: Saved market data at 2025-11-10 13:29:48 spot=25635.3
+2025-11-10 13:30:41,609 ERROR ai_trading: AI Analysis Error: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=60)
+2025-11-10 13:30:47,769 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:31:11,979 INFO ai_trading: Saved market data at 2025-11-10 13:31:11 spot=25636.05
+2025-11-10 13:31:18,164 INFO ai_trading: Saved market data at 2025-11-10 13:31:18 spot=25635.3
+2025-11-10 13:31:29,812 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:32:00,203 INFO ai_trading: Saved market data at 2025-11-10 13:32:00 spot=25637.7
+2025-11-10 13:32:49,077 INFO ai_trading: Saved market data at 2025-11-10 13:32:49 spot=25639.25
+2025-11-10 13:33:24,317 INFO ai_trading: Saved market data at 2025-11-10 13:33:24 spot=25639.25
+2025-11-10 13:33:30,643 INFO ai_trading: Saved market data at 2025-11-10 13:33:30 spot=25639.25
+2025-11-10 13:33:34,052 INFO ai_trading: Saved market data at 2025-11-10 13:33:34 spot=25639.25
+2025-11-10 13:33:41,129 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:34:11,475 INFO ai_trading: Saved market data at 2025-11-10 13:34:11 spot=25639.25
+2025-11-10 13:34:52,640 INFO ai_trading: Saved market data at 2025-11-10 13:34:52 spot=25634.4
+2025-11-10 13:35:35,690 INFO ai_trading: Saved market data at 2025-11-10 13:35:35 spot=25634.4
+2025-11-10 13:35:35,898 INFO ai_trading: Saved market data at 2025-11-10 13:35:35 spot=25634.4
+2025-11-10 13:36:18,906 INFO ai_trading: Saved market data at 2025-11-10 13:36:18 spot=25634.4
+2025-11-10 13:37:15,145 INFO ai_trading: Saved market data at 2025-11-10 13:37:15 spot=25637.1
+2025-11-10 13:37:57,726 INFO ai_trading: Saved market data at 2025-11-10 13:37:57 spot=25637.1
+2025-11-10 13:37:59,293 INFO ai_trading: Saved market data at 2025-11-10 13:37:59 spot=25637.1
+2025-11-10 13:38:02,311 INFO ai_trading: Saved market data at 2025-11-10 13:38:02 spot=25637.9
+2025-11-10 13:38:49,363 INFO ai_trading: Saved market data at 2025-11-10 13:38:49 spot=25637.1
+2025-11-10 13:38:56,110 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:39:26,479 INFO ai_trading: Saved market data at 2025-11-10 13:39:26 spot=25637.1
+2025-11-10 13:39:32,262 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:40:02,628 INFO ai_trading: Saved market data at 2025-11-10 13:40:02 spot=25638.35
+2025-11-10 13:40:09,292 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:40:33,388 INFO ai_trading: Saved market data at 2025-11-10 13:40:33 spot=25638.35
+2025-11-10 13:40:39,682 INFO ai_trading: Saved market data at 2025-11-10 13:40:39 spot=25638.35
+2025-11-10 13:41:34,797 INFO ai_trading: Saved market data at 2025-11-10 13:41:34 spot=25639.25
+2025-11-10 13:42:10,521 INFO ai_trading: Saved market data at 2025-11-10 13:42:10 spot=25636.9
+2025-11-10 13:42:18,531 INFO ai_trading: Saved market data at 2025-11-10 13:42:18 spot=25635.95
+2025-11-10 13:42:47,720 INFO ai_trading: Saved market data at 2025-11-10 13:42:47 spot=25635.95
+2025-11-10 13:43:04,494 INFO ai_trading: Saved market data at 2025-11-10 13:43:04 spot=25633.85
+2025-11-10 13:43:53,417 INFO ai_trading: Saved market data at 2025-11-10 13:43:53 spot=25633.75
+2025-11-10 13:44:40,691 INFO ai_trading: Saved market data at 2025-11-10 13:44:40 spot=25633.85
+2025-11-10 13:45:01,723 INFO ai_trading: Saved market data at 2025-11-10 13:45:01 spot=25633.85
+2025-11-10 13:45:20,657 INFO ai_trading: Saved market data at 2025-11-10 13:45:20 spot=25633.85
+2025-11-10 13:45:27,874 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:45:58,249 INFO ai_trading: Saved market data at 2025-11-10 13:45:58 spot=25626.1
+2025-11-10 13:46:04,832 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:46:21,973 INFO ai_trading: Saved market data at 2025-11-10 13:46:21 spot=25625.65
+2025-11-10 13:46:28,403 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:46:35,182 INFO ai_trading: Saved market data at 2025-11-10 13:46:35 spot=25626.1
+2025-11-10 13:46:58,737 INFO ai_trading: Saved market data at 2025-11-10 13:46:58 spot=25626.1
+2025-11-10 13:47:15,472 INFO ai_trading: Saved market data at 2025-11-10 13:47:15 spot=25625.65
+2025-11-10 13:47:28,364 INFO ai_trading: Saved market data at 2025-11-10 13:47:28 spot=25625.65
+2025-11-10 13:47:35,454 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:48:05,829 INFO ai_trading: Saved market data at 2025-11-10 13:48:05 spot=25599.8
+2025-11-10 13:48:54,269 INFO ai_trading: Saved market data at 2025-11-10 13:48:54 spot=25599.8
+2025-11-10 13:49:28,110 INFO ai_trading: Saved market data at 2025-11-10 13:49:28 spot=25599.8
+2025-11-10 13:49:38,361 INFO ai_trading: Saved market data at 2025-11-10 13:49:38 spot=25583.5
+2025-11-10 13:49:48,596 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:50:18,925 INFO ai_trading: Saved market data at 2025-11-10 13:50:18 spot=25583.5
+2025-11-10 13:51:11,257 INFO ai_trading: Saved market data at 2025-11-10 13:51:11 spot=25583.5
+2025-11-10 13:51:13,100 INFO ai_trading: Saved market data at 2025-11-10 13:51:13 spot=25583.5
+2025-11-10 13:51:42,298 INFO ai_trading: Saved market data at 2025-11-10 13:51:42 spot=25583.5
+2025-11-10 13:51:55,950 INFO ai_trading: Saved market data at 2025-11-10 13:51:55 spot=25609.75
+2025-11-10 13:52:06,489 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:52:36,848 INFO ai_trading: Saved market data at 2025-11-10 13:52:36 spot=25609.75
+2025-11-10 13:53:28,829 INFO ai_trading: Saved market data at 2025-11-10 13:53:28 spot=25609.05
+2025-11-10 13:54:00,527 INFO ai_trading: Saved market data at 2025-11-10 13:54:00 spot=25609.05
+2025-11-10 13:54:09,186 INFO ai_trading: Saved market data at 2025-11-10 13:54:09 spot=25609.05
+2025-11-10 13:54:19,256 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:54:49,643 INFO ai_trading: Saved market data at 2025-11-10 13:54:49 spot=25606.75
+2025-11-10 13:55:36,499 INFO ai_trading: Saved market data at 2025-11-10 13:55:36 spot=25606.65
+2025-11-10 13:55:40,126 INFO ai_trading: Saved market data at 2025-11-10 13:55:40 spot=25606.65
+2025-11-10 13:56:13,498 INFO ai_trading: Saved market data at 2025-11-10 13:56:13 spot=25606.65
+2025-11-10 13:56:17,665 INFO ai_trading: Saved market data at 2025-11-10 13:56:17 spot=25606.65
+2025-11-10 13:57:14,881 INFO ai_trading: Saved market data at 2025-11-10 13:57:14 spot=25606.5
+2025-11-10 13:57:58,487 INFO ai_trading: Saved market data at 2025-11-10 13:57:58 spot=25606.5
+2025-11-10 13:58:26,029 INFO ai_trading: Saved market data at 2025-11-10 13:58:25 spot=25606.5
+2025-11-10 13:58:43,145 INFO ai_trading: Saved market data at 2025-11-10 13:58:43 spot=25606.5
+2025-11-10 13:58:50,393 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:59:20,719 INFO ai_trading: Saved market data at 2025-11-10 13:59:20 spot=25603.05
+2025-11-10 13:59:27,677 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 13:59:58,034 INFO ai_trading: Saved market data at 2025-11-10 13:59:57 spot=25603.05
+2025-11-10 13:59:58,185 INFO ai_trading: Saved market data at 2025-11-10 13:59:58 spot=25603.05
+2025-11-10 14:00:04,962 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:00:35,284 INFO ai_trading: Saved market data at 2025-11-10 14:00:35 spot=25603.05
+2025-11-10 14:00:43,909 INFO ai_trading: Saved market data at 2025-11-10 14:00:43 spot=25603.05
+2025-11-10 14:01:20,499 INFO ai_trading: Saved market data at 2025-11-10 14:01:20 spot=25603.05
+2025-11-10 14:01:27,946 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:01:58,298 INFO ai_trading: Saved market data at 2025-11-10 14:01:58 spot=25600.35
+2025-11-10 14:02:04,884 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:02:35,214 INFO ai_trading: Saved market data at 2025-11-10 14:02:35 spot=25600.35
+2025-11-10 14:02:41,902 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:03:06,605 INFO ai_trading: Saved market data at 2025-11-10 14:03:06 spot=25600.35
+2025-11-10 14:03:12,257 INFO ai_trading: Saved market data at 2025-11-10 14:03:12 spot=25600.35
+2025-11-10 14:03:29,445 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:03:59,812 INFO ai_trading: Saved market data at 2025-11-10 14:03:59 spot=25599.35
+2025-11-10 14:04:06,224 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:04:27,670 INFO ai_trading: Saved market data at 2025-11-10 14:04:27 spot=25599.35
+2025-11-10 14:04:34,371 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:04:36,578 INFO ai_trading: Saved market data at 2025-11-10 14:04:36 spot=25614.7
+2025-11-10 14:04:43,918 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:05:04,727 INFO ai_trading: Saved market data at 2025-11-10 14:05:04 spot=25614.7
+2025-11-10 14:05:11,480 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:05:14,294 INFO ai_trading: Saved market data at 2025-11-10 14:05:14 spot=25614.7
+2025-11-10 14:05:21,077 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:05:23,686 INFO ai_trading: Saved market data at 2025-11-10 14:05:23 spot=25614.7
+2025-11-10 14:05:41,870 INFO ai_trading: Saved market data at 2025-11-10 14:05:41 spot=25614.7
+2025-11-10 14:05:48,756 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:05:51,578 INFO ai_trading: Saved market data at 2025-11-10 14:05:51 spot=25614.7
+2025-11-10 14:06:19,094 INFO ai_trading: Saved market data at 2025-11-10 14:06:19 spot=25614.7
+2025-11-10 14:06:42,276 INFO ai_trading: Saved market data at 2025-11-10 14:06:42 spot=25614.7
+2025-11-10 14:07:25,825 INFO ai_trading: Saved market data at 2025-11-10 14:07:25 spot=25615.6
+2025-11-10 14:07:37,609 INFO ai_trading: Saved market data at 2025-11-10 14:07:37 spot=25615.6
+2025-11-10 14:08:09,674 INFO ai_trading: Saved market data at 2025-11-10 14:08:09 spot=25620.3
+2025-11-10 14:08:17,243 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:08:47,614 INFO ai_trading: Saved market data at 2025-11-10 14:08:47 spot=25620.3
+2025-11-10 14:08:54,229 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:09:24,571 INFO ai_trading: Saved market data at 2025-11-10 14:09:24 spot=25620.3
+2025-11-10 14:09:31,286 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:09:50,530 INFO ai_trading: Saved market data at 2025-11-10 14:09:50 spot=25613.8
+2025-11-10 14:10:01,648 INFO ai_trading: Saved market data at 2025-11-10 14:10:01 spot=25613.8
+2025-11-10 14:10:10,348 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:10:33,821 INFO ai_trading: Saved market data at 2025-11-10 14:10:33 spot=25613.8
+2025-11-10 14:10:40,703 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:10:40,721 INFO ai_trading: Saved market data at 2025-11-10 14:10:40 spot=25613.8
+2025-11-10 14:11:11,095 INFO ai_trading: Saved market data at 2025-11-10 14:11:11 spot=25613.8
+2025-11-10 14:11:28,928 INFO ai_trading: Saved market data at 2025-11-10 14:11:28 spot=25613.8
+2025-11-10 14:12:03,677 INFO ai_trading: Saved market data at 2025-11-10 14:12:03 spot=25617.5
+2025-11-10 14:12:14,087 INFO ai_trading: Saved market data at 2025-11-10 14:12:14 spot=25616.8
+2025-11-10 14:13:19,981 INFO ai_trading: Saved market data at 2025-11-10 14:13:19 spot=25617.5
+2025-11-10 14:14:05,254 INFO ai_trading: Saved market data at 2025-11-10 14:14:05 spot=25614.5
+2025-11-10 14:14:23,421 INFO ai_trading: Saved market data at 2025-11-10 14:14:23 spot=25615.3
+2025-11-10 14:14:47,979 INFO ai_trading: Saved market data at 2025-11-10 14:14:47 spot=25614.5
+2025-11-10 14:14:56,018 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:15:26,361 INFO ai_trading: Saved market data at 2025-11-10 14:15:26 spot=25618.65
+2025-11-10 14:15:29,804 INFO ai_trading: Saved market data at 2025-11-10 14:15:29 spot=25618.65
+2025-11-10 14:15:32,925 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:16:03,269 INFO ai_trading: Saved market data at 2025-11-10 14:16:03 spot=25618.65
+2025-11-10 14:16:37,293 INFO ai_trading: Saved market data at 2025-11-10 14:16:37 spot=25618.65
+2025-11-10 14:16:47,419 INFO ai_trading: Saved market data at 2025-11-10 14:16:47 spot=25618.65
+2025-11-10 14:16:54,796 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:17:25,150 INFO ai_trading: Saved market data at 2025-11-10 14:17:25 spot=25618.65
+2025-11-10 14:17:31,299 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:18:01,682 INFO ai_trading: Saved market data at 2025-11-10 14:18:01 spot=25623.8
+2025-11-10 14:18:08,193 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:18:38,581 INFO ai_trading: Saved market data at 2025-11-10 14:18:38 spot=25623.8
+2025-11-10 14:18:44,352 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:18:49,040 INFO ai_trading: Saved market data at 2025-11-10 14:18:49 spot=25623.2
+2025-11-10 14:19:14,706 INFO ai_trading: Saved market data at 2025-11-10 14:19:14 spot=25624.55
+2025-11-10 14:19:20,891 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:19:51,281 INFO ai_trading: Saved market data at 2025-11-10 14:19:51 spot=25624.55
+2025-11-10 14:19:51,781 INFO ai_trading: Saved market data at 2025-11-10 14:19:51 spot=25624.55
+2025-11-10 14:19:57,665 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:20:03,437 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:20:27,980 INFO ai_trading: Saved market data at 2025-11-10 14:20:27 spot=25624.55
+2025-11-10 14:20:33,880 INFO ai_trading: Saved market data at 2025-11-10 14:20:33 spot=25624.55
+2025-11-10 14:20:34,016 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:21:01,279 INFO ai_trading: Saved market data at 2025-11-10 14:21:01 spot=25624.95
+2025-11-10 14:21:04,705 INFO ai_trading: Saved market data at 2025-11-10 14:21:04 spot=25624.95
+2025-11-10 14:21:19,775 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:21:50,212 INFO ai_trading: Saved market data at 2025-11-10 14:21:50 spot=25622.7
+2025-11-10 14:21:56,022 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:22:26,393 INFO ai_trading: Saved market data at 2025-11-10 14:22:26 spot=25622.2
+2025-11-10 14:22:31,915 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:23:02,551 INFO ai_trading: Saved market data at 2025-11-10 14:23:02 spot=25622.2
+2025-11-10 14:23:08,273 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:23:14,119 INFO ai_trading: Saved market data at 2025-11-10 14:23:14 spot=25622.2
+2025-11-10 14:23:38,602 INFO ai_trading: Saved market data at 2025-11-10 14:23:38 spot=25622.2
+2025-11-10 14:23:44,982 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:24:15,384 INFO ai_trading: Saved market data at 2025-11-10 14:24:15 spot=25621.65
+2025-11-10 14:24:21,172 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:24:51,766 INFO ai_trading: Saved market data at 2025-11-10 14:24:51 spot=25621.65
+2025-11-10 14:24:55,150 INFO ai_trading: Saved market data at 2025-11-10 14:24:55 spot=25640.35
+2025-11-10 14:24:57,770 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:25:25,265 INFO ai_trading: Saved market data at 2025-11-10 14:25:25 spot=25640.4
+2025-11-10 14:25:28,191 INFO ai_trading: Saved market data at 2025-11-10 14:25:28 spot=25640.4
+2025-11-10 14:25:42,312 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:26:13,172 INFO ai_trading: Saved market data at 2025-11-10 14:26:13 spot=25640.4
+2025-11-10 14:26:19,195 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:26:49,538 INFO ai_trading: Saved market data at 2025-11-10 14:26:49 spot=25640.4
+2025-11-10 14:26:55,385 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:27:25,704 INFO ai_trading: Saved market data at 2025-11-10 14:27:25 spot=25634.95
+2025-11-10 14:27:31,586 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:27:37,104 INFO ai_trading: Saved market data at 2025-11-10 14:27:37 spot=25634.95
+2025-11-10 14:28:01,937 INFO ai_trading: Saved market data at 2025-11-10 14:28:01 spot=25634.95
+2025-11-10 14:28:08,145 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:28:38,528 INFO ai_trading: Saved market data at 2025-11-10 14:28:38 spot=25634.95
+2025-11-10 14:28:44,250 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:29:14,606 INFO ai_trading: Saved market data at 2025-11-10 14:29:14 spot=25637.3
+2025-11-10 14:29:15,898 INFO ai_trading: Saved market data at 2025-11-10 14:29:15 spot=25634.35
+2025-11-10 14:29:20,385 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:29:48,763 INFO ai_trading: Saved market data at 2025-11-10 14:29:48 spot=25637.95
+2025-11-10 14:29:50,763 INFO ai_trading: Saved market data at 2025-11-10 14:29:50 spot=25637.3
+2025-11-10 14:30:21,211 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:30:51,522 INFO ai_trading: Saved market data at 2025-11-10 14:30:51 spot=25637.3
+2025-11-10 14:30:57,648 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:31:27,989 INFO ai_trading: Saved market data at 2025-11-10 14:31:27 spot=25637.95
+2025-11-10 14:31:33,942 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:32:04,326 INFO ai_trading: Saved market data at 2025-11-10 14:32:04 spot=25639.05
+2025-11-10 14:32:10,398 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:32:15,401 INFO ai_trading: Saved market data at 2025-11-10 14:32:15 spot=25635.15
+2025-11-10 14:32:40,739 INFO ai_trading: Saved market data at 2025-11-10 14:32:40 spot=25632.15
+2025-11-10 14:32:47,650 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:33:17,984 INFO ai_trading: Saved market data at 2025-11-10 14:33:17 spot=25639.05
+2025-11-10 14:33:23,791 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:33:39,417 INFO ai_trading: Saved market data at 2025-11-10 14:33:39 spot=25639.05
+2025-11-10 14:33:45,492 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:33:54,117 INFO ai_trading: Saved market data at 2025-11-10 14:33:54 spot=25639.05
+2025-11-10 14:33:59,963 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:34:15,825 INFO ai_trading: Saved market data at 2025-11-10 14:34:15 spot=25632.15
+2025-11-10 14:34:29,287 INFO ai_trading: Saved market data at 2025-11-10 14:34:29 spot=25632.15
+2025-11-10 14:34:30,356 INFO ai_trading: Saved market data at 2025-11-10 14:34:30 spot=25632.15
+2025-11-10 14:35:16,795 INFO ai_trading: Saved market data at 2025-11-10 14:35:16 spot=25624.95
+2025-11-10 14:35:23,303 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:35:53,661 INFO ai_trading: Saved market data at 2025-11-10 14:35:53 spot=25624.95
+2025-11-10 14:35:59,218 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:36:29,576 INFO ai_trading: Saved market data at 2025-11-10 14:36:29 spot=25624.95
+2025-11-10 14:36:35,588 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:36:59,888 INFO ai_trading: Saved market data at 2025-11-10 14:36:59 spot=25625.3
+2025-11-10 14:37:06,206 INFO ai_trading: Saved market data at 2025-11-10 14:37:06 spot=25624.1
+2025-11-10 14:37:17,844 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:37:48,195 INFO ai_trading: Saved market data at 2025-11-10 14:37:48 spot=25624.7
+2025-11-10 14:37:54,256 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:38:24,711 INFO ai_trading: Saved market data at 2025-11-10 14:38:24 spot=25624.7
+2025-11-10 14:38:30,512 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:38:36,814 INFO ai_trading: Saved market data at 2025-11-10 14:38:36 spot=25624.1
+2025-11-10 14:38:42,624 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:39:00,890 INFO ai_trading: Saved market data at 2025-11-10 14:39:00 spot=25624.7
+2025-11-10 14:39:06,661 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:39:12,391 INFO ai_trading: Saved market data at 2025-11-10 14:39:12 spot=25624.7
+2025-11-10 14:39:12,966 INFO ai_trading: Saved market data at 2025-11-10 14:39:12 spot=25624.1
+2025-11-10 14:39:25,638 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:39:37,073 INFO ai_trading: Saved market data at 2025-11-10 14:39:37 spot=25624.7
+2025-11-10 14:39:43,211 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:39:55,982 INFO ai_trading: Saved market data at 2025-11-10 14:39:55 spot=25632.15
+2025-11-10 14:40:01,747 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:40:13,555 INFO ai_trading: Saved market data at 2025-11-10 14:40:13 spot=25632.15
+2025-11-10 14:40:32,119 INFO ai_trading: Saved market data at 2025-11-10 14:40:32 spot=25632.15
+2025-11-10 14:41:03,618 INFO ai_trading: Saved market data at 2025-11-10 14:41:03 spot=25632.55
+2025-11-10 14:41:20,343 INFO ai_trading: Saved market data at 2025-11-10 14:41:20 spot=25632.55
+2025-11-10 14:41:45,161 INFO ai_trading: Saved market data at 2025-11-10 14:41:45 spot=25627.65
+2025-11-10 14:41:52,149 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:42:22,526 INFO ai_trading: Saved market data at 2025-11-10 14:42:22 spot=25627.65
+2025-11-10 14:42:28,426 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:42:58,759 INFO ai_trading: Saved market data at 2025-11-10 14:42:58 spot=25625.65
+2025-11-10 14:43:04,854 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:43:35,200 INFO ai_trading: Saved market data at 2025-11-10 14:43:35 spot=25625.65
+2025-11-10 14:43:36,534 INFO ai_trading: Saved market data at 2025-11-10 14:43:36 spot=25627.65
+2025-11-10 14:43:41,007 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:44:11,349 INFO ai_trading: Saved market data at 2025-11-10 14:44:11 spot=25625.65
+2025-11-10 14:44:17,849 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:44:45,448 INFO ai_trading: Saved market data at 2025-11-10 14:44:45 spot=25624.2
+2025-11-10 14:44:48,265 INFO ai_trading: Saved market data at 2025-11-10 14:44:48 spot=25625.65
+2025-11-10 14:44:50,986 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:44:56,686 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:45:21,340 INFO ai_trading: Saved market data at 2025-11-10 14:45:21 spot=25611.4
+2025-11-10 14:45:27,041 INFO ai_trading: Saved market data at 2025-11-10 14:45:27 spot=25625.65
+2025-11-10 14:45:27,218 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:45:33,092 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:45:54,239 INFO ai_trading: Saved market data at 2025-11-10 14:45:54 spot=25611.35
+2025-11-10 14:45:57,581 INFO ai_trading: Saved market data at 2025-11-10 14:45:57 spot=25611.4
+2025-11-10 14:46:03,457 INFO ai_trading: Saved market data at 2025-11-10 14:46:03 spot=25611.4
+2025-11-10 14:46:16,248 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:46:21,933 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:46:46,622 INFO ai_trading: Saved market data at 2025-11-10 14:46:46 spot=25605.1
+2025-11-10 14:46:52,281 INFO ai_trading: Saved market data at 2025-11-10 14:46:52 spot=25611.35
+2025-11-10 14:46:52,987 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:46:59,459 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:47:23,321 INFO ai_trading: Saved market data at 2025-11-10 14:47:23 spot=25605.1
+2025-11-10 14:47:29,788 INFO ai_trading: Saved market data at 2025-11-10 14:47:29 spot=25611.35
+2025-11-10 14:47:29,928 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:48:00,287 INFO ai_trading: Saved market data at 2025-11-10 14:48:00 spot=25605.85
+2025-11-10 14:48:10,280 INFO ai_trading: Saved market data at 2025-11-10 14:48:10 spot=25605.1
+2025-11-10 14:48:19,338 INFO ai_trading: Saved market data at 2025-11-10 14:48:19 spot=25605.1
+2025-11-10 14:48:34,540 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:49:04,879 INFO ai_trading: Saved market data at 2025-11-10 14:49:04 spot=25607.4
+2025-11-10 14:49:11,620 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:49:42,003 INFO ai_trading: Saved market data at 2025-11-10 14:49:41 spot=25608.25
+2025-11-10 14:49:48,122 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:50:18,449 INFO ai_trading: Saved market data at 2025-11-10 14:50:18 spot=25608.25
+2025-11-10 14:50:26,708 INFO ai_trading: Saved market data at 2025-11-10 14:50:26 spot=25608.25
+2025-11-10 14:51:08,464 INFO ai_trading: Saved market data at 2025-11-10 14:51:08 spot=25608.25
+2025-11-10 14:51:15,152 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:51:45,504 INFO ai_trading: Saved market data at 2025-11-10 14:51:45 spot=25605.6
+2025-11-10 14:51:51,403 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:52:12,772 INFO ai_trading: Saved market data at 2025-11-10 14:52:12 spot=25605.6
+2025-11-10 14:52:18,755 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:52:21,722 INFO ai_trading: Saved market data at 2025-11-10 14:52:21 spot=25605.6
+2025-11-10 14:52:49,121 INFO ai_trading: Saved market data at 2025-11-10 14:52:49 spot=25605.6
+2025-11-10 14:52:55,189 INFO ai_trading: Saved market data at 2025-11-10 14:52:55 spot=25607.6
+2025-11-10 14:53:12,539 INFO ai_trading: Saved market data at 2025-11-10 14:53:12 spot=25606.15
+2025-11-10 14:53:20,319 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:53:50,674 INFO ai_trading: Saved market data at 2025-11-10 14:53:50 spot=25606.15
+2025-11-10 14:53:56,938 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:54:27,283 INFO ai_trading: Saved market data at 2025-11-10 14:54:27 spot=25606.15
+2025-11-10 14:54:33,819 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:55:04,183 INFO ai_trading: Saved market data at 2025-11-10 14:55:04 spot=25605.25
+2025-11-10 14:55:13,983 INFO ai_trading: Saved market data at 2025-11-10 14:55:13 spot=25605.7
+2025-11-10 14:55:54,099 INFO ai_trading: Saved market data at 2025-11-10 14:55:54 spot=25605.7
+2025-11-10 14:56:01,121 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:56:31,466 INFO ai_trading: Saved market data at 2025-11-10 14:56:31 spot=25605.7
+2025-11-10 14:56:37,366 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:57:04,390 INFO ai_trading: Saved market data at 2025-11-10 14:57:04 spot=25605.7
+2025-11-10 14:57:07,717 INFO ai_trading: Saved market data at 2025-11-10 14:57:07 spot=25605.7
+2025-11-10 14:57:10,724 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:57:37,723 INFO ai_trading: Saved market data at 2025-11-10 14:57:37 spot=25605.7
+2025-11-10 14:57:41,084 INFO ai_trading: Saved market data at 2025-11-10 14:57:41 spot=25608.1
+2025-11-10 14:57:58,712 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 14:58:00,292 INFO ai_trading: Saved market data at 2025-11-10 14:58:00 spot=25608.1
+2025-11-10 14:58:29,091 INFO ai_trading: Saved market data at 2025-11-10 14:58:29 spot=25608.1
+2025-11-10 14:58:51,766 INFO ai_trading: Saved market data at 2025-11-10 14:58:51 spot=25608.1
+2025-11-10 14:59:35,669 INFO ai_trading: Saved market data at 2025-11-10 14:59:35 spot=25608.1
+2025-11-10 14:59:52,406 INFO ai_trading: Saved market data at 2025-11-10 14:59:52 spot=25609.7
+2025-11-10 15:00:20,864 INFO ai_trading: Saved market data at 2025-11-10 15:00:20 spot=25609.7
+2025-11-10 15:00:27,970 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:00:58,363 INFO ai_trading: Saved market data at 2025-11-10 15:00:58 spot=25609.7
+2025-11-10 15:01:48,236 INFO ai_trading: Saved market data at 2025-11-10 15:01:48 spot=25609.25
+2025-11-10 15:02:06,645 INFO ai_trading: Saved market data at 2025-11-10 15:02:06 spot=25602.3
+2025-11-10 15:02:31,903 INFO ai_trading: Saved market data at 2025-11-10 15:02:31 spot=25602.2
+2025-11-10 15:02:45,345 INFO ai_trading: Saved market data at 2025-11-10 15:02:45 spot=25602.2
+2025-11-10 15:03:19,284 INFO ai_trading: Saved market data at 2025-11-10 15:03:19 spot=25590.05
+2025-11-10 15:04:01,224 INFO ai_trading: Saved market data at 2025-11-10 15:04:01 spot=25590.05
+2025-11-10 15:04:31,304 INFO ai_trading: Saved market data at 2025-11-10 15:04:31 spot=25590.05
+2025-11-10 15:04:43,157 INFO ai_trading: Saved market data at 2025-11-10 15:04:43 spot=25590.05
+2025-11-10 15:04:54,311 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:05:24,763 INFO ai_trading: Saved market data at 2025-11-10 15:05:24 spot=25590.05
+2025-11-10 15:06:12,788 INFO ai_trading: Saved market data at 2025-11-10 15:06:12 spot=25586.95
+2025-11-10 15:06:48,537 INFO ai_trading: Saved market data at 2025-11-10 15:06:48 spot=25586.95
+2025-11-10 15:06:56,296 INFO ai_trading: Saved market data at 2025-11-10 15:06:56 spot=25586.95
+2025-11-10 15:07:00,863 INFO ai_trading: Saved market data at 2025-11-10 15:07:00 spot=25586.95
+2025-11-10 15:07:57,978 INFO ai_trading: Saved market data at 2025-11-10 15:07:57 spot=25588.1
+2025-11-10 15:08:41,943 INFO ai_trading: Saved market data at 2025-11-10 15:08:41 spot=25581.4
+2025-11-10 15:09:09,078 INFO ai_trading: Saved market data at 2025-11-10 15:09:09 spot=25580.65
+2025-11-10 15:09:25,387 INFO ai_trading: Saved market data at 2025-11-10 15:09:25 spot=25581.4
+2025-11-10 15:09:32,806 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:10:03,244 INFO ai_trading: Saved market data at 2025-11-10 15:10:03 spot=25580.65
+2025-11-10 15:10:52,742 INFO ai_trading: Saved market data at 2025-11-10 15:10:52 spot=25581.4
+2025-11-10 15:11:26,025 INFO ai_trading: Saved market data at 2025-11-10 15:11:25 spot=25581.4
+2025-11-10 15:11:37,425 INFO ai_trading: Saved market data at 2025-11-10 15:11:37 spot=25580.65
+2025-11-10 15:11:37,459 INFO ai_trading: Saved market data at 2025-11-10 15:11:37 spot=25581.4
+2025-11-10 15:11:44,503 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:12:14,850 INFO ai_trading: Saved market data at 2025-11-10 15:12:14 spot=25574.9
+2025-11-10 15:12:33,566 INFO ai_trading: Saved market data at 2025-11-10 15:12:33 spot=25574.9
+2025-11-10 15:13:17,706 INFO ai_trading: Saved market data at 2025-11-10 15:13:17 spot=25569.45
+2025-11-10 15:13:37,823 INFO ai_trading: Saved market data at 2025-11-10 15:13:37 spot=25570.65
+2025-11-10 15:14:02,973 INFO ai_trading: Saved market data at 2025-11-10 15:14:02 spot=25569.45
+2025-11-10 15:14:49,153 INFO ai_trading: Saved market data at 2025-11-10 15:14:49 spot=25569.45
+2025-11-10 15:15:31,603 INFO ai_trading: Saved market data at 2025-11-10 15:15:31 spot=25566.05
+2025-11-10 15:15:53,145 INFO ai_trading: Saved market data at 2025-11-10 15:15:53 spot=25566.05
+2025-11-10 15:16:11,761 INFO ai_trading: Saved market data at 2025-11-10 15:16:11 spot=25566.05
+2025-11-10 15:16:26,662 INFO ai_trading: Saved market data at 2025-11-10 15:16:26 spot=25566.05
+2025-11-10 15:16:57,803 INFO ai_trading: Saved market data at 2025-11-10 15:16:57 spot=25566.05
+2025-11-10 15:17:39,914 INFO ai_trading: Saved market data at 2025-11-10 15:17:39 spot=25572.95
+2025-11-10 15:18:05,746 INFO ai_trading: Saved market data at 2025-11-10 15:18:05 spot=25573.1
+2025-11-10 15:18:22,155 INFO ai_trading: Saved market data at 2025-11-10 15:18:22 spot=25573.1
+2025-11-10 15:19:09,444 INFO ai_trading: Saved market data at 2025-11-10 15:19:09 spot=25569.5
+2025-11-10 15:19:53,387 INFO ai_trading: Saved market data at 2025-11-10 15:19:53 spot=25569.5
+2025-11-10 15:20:21,752 INFO ai_trading: Saved market data at 2025-11-10 15:20:21 spot=25569.5
+2025-11-10 15:20:36,802 INFO ai_trading: Saved market data at 2025-11-10 15:20:36 spot=25569.5
+2025-11-10 15:20:41,160 INFO ai_trading: Saved market data at 2025-11-10 15:20:41 spot=25568.65
+2025-11-10 15:20:44,790 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:21:15,301 INFO ai_trading: Saved market data at 2025-11-10 15:21:15 spot=25569.5
+2025-11-10 15:21:57,124 INFO ai_trading: Saved market data at 2025-11-10 15:21:57 spot=25567.4
+2025-11-10 15:22:34,957 INFO ai_trading: Saved market data at 2025-11-10 15:22:34 spot=25567.4
+2025-11-10 15:22:40,574 INFO ai_trading: Saved market data at 2025-11-10 15:22:40 spot=25567.4
+2025-11-10 15:23:39,473 INFO ai_trading: Saved market data at 2025-11-10 15:23:39 spot=25564.8
+2025-11-10 15:24:21,680 INFO ai_trading: Saved market data at 2025-11-10 15:24:21 spot=25564.8
+2025-11-10 15:24:49,948 INFO ai_trading: Saved market data at 2025-11-10 15:24:49 spot=25564.8
+2025-11-10 15:25:05,723 INFO ai_trading: Saved market data at 2025-11-10 15:25:05 spot=25568.65
+2025-11-10 15:25:06,332 INFO ai_trading: Saved market data at 2025-11-10 15:25:06 spot=25564.8
+2025-11-10 15:26:24,754 INFO ai_trading: Saved market data at 2025-11-10 15:26:24 spot=25568.65
+2025-11-10 15:27:10,771 INFO ai_trading: Saved market data at 2025-11-10 15:27:10 spot=25571.2
+2025-11-10 15:27:18,931 INFO ai_trading: Saved market data at 2025-11-10 15:27:18 spot=25568.65
+2025-11-10 15:27:53,954 INFO ai_trading: Saved market data at 2025-11-10 15:27:53 spot=25571.2
+2025-11-10 15:28:44,685 INFO ai_trading: Saved market data at 2025-11-10 15:28:44 spot=25571.4
+2025-11-10 15:29:28,475 INFO ai_trading: Saved market data at 2025-11-10 15:29:28 spot=25571.4
+2025-11-10 15:29:41,235 INFO ai_trading: Saved market data at 2025-11-10 15:29:41 spot=25570.1
+2025-11-10 15:29:41,544 INFO ai_trading: Saved market data at 2025-11-10 15:29:41 spot=25570.1
+2025-11-10 15:30:14,302 INFO ai_trading: Saved market data at 2025-11-10 15:30:14 spot=25570.1
+2025-11-10 15:31:05,733 INFO ai_trading: Saved market data at 2025-11-10 15:31:05 spot=25570.1
+2025-11-10 15:31:49,016 INFO ai_trading: Saved market data at 2025-11-10 15:31:48 spot=25575.3
+2025-11-10 15:32:12,010 INFO ai_trading: Saved market data at 2025-11-10 15:32:11 spot=25570.1
+2025-11-10 15:32:32,253 INFO ai_trading: Saved market data at 2025-11-10 15:32:32 spot=25575.3
+2025-11-10 15:33:25,077 INFO ai_trading: Saved market data at 2025-11-10 15:33:25 spot=25575.3
+2025-11-10 15:33:56,244 INFO ai_trading: Saved market data at 2025-11-10 15:33:56 spot=25575.3
+2025-11-10 15:34:06,445 INFO ai_trading: Saved market data at 2025-11-10 15:34:06 spot=25575.3
+2025-11-10 15:34:26,251 INFO ai_trading: Saved market data at 2025-11-10 15:34:26 spot=25575.3
+2025-11-10 15:34:51,242 INFO ai_trading: Saved market data at 2025-11-10 15:34:51 spot=25575.3
+2025-11-10 15:35:43,133 INFO ai_trading: Saved market data at 2025-11-10 15:35:43 spot=25575.3
+2025-11-10 15:36:28,141 INFO ai_trading: Saved market data at 2025-11-10 15:36:28 spot=25575.3
+2025-11-10 15:36:45,324 INFO ai_trading: Saved market data at 2025-11-10 15:36:45 spot=25575.3
+2025-11-10 15:37:14,232 INFO ai_trading: Saved market data at 2025-11-10 15:37:14 spot=25575.3
+2025-11-10 15:37:23,257 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:37:53,656 INFO ai_trading: Saved market data at 2025-11-10 15:37:53 spot=25575.3
+2025-11-10 15:38:08,832 INFO ai_trading: Saved market data at 2025-11-10 15:38:08 spot=25575.3
+2025-11-10 15:38:43,913 INFO ai_trading: Saved market data at 2025-11-10 15:38:43 spot=25575.3
+2025-11-10 15:39:00,188 INFO ai_trading: Saved market data at 2025-11-10 15:39:00 spot=25575.3
+2025-11-10 15:39:27,189 INFO ai_trading: Saved market data at 2025-11-10 15:39:27 spot=25575.3
+2025-11-10 15:39:35,014 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:40:05,380 INFO ai_trading: Saved market data at 2025-11-10 15:40:05 spot=25575.3
+2025-11-10 15:40:55,553 INFO ai_trading: Saved market data at 2025-11-10 15:40:55 spot=25575.3
+2025-11-10 15:41:23,587 INFO ai_trading: Saved market data at 2025-11-10 15:41:23 spot=25575.3
+2025-11-10 15:41:41,544 INFO ai_trading: Saved market data at 2025-11-10 15:41:41 spot=25575.3
+2025-11-10 15:41:50,026 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:42:20,402 INFO ai_trading: Saved market data at 2025-11-10 15:42:20 spot=25575.3
+2025-11-10 15:42:26,002 INFO ai_trading: Saved market data at 2025-11-10 15:42:25 spot=25575.3
+2025-11-10 15:42:26,705 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:42:57,136 INFO ai_trading: Saved market data at 2025-11-10 15:42:57 spot=25575.3
+2025-11-10 15:43:36,905 INFO ai_trading: Saved market data at 2025-11-10 15:43:36 spot=25575.3
+2025-11-10 15:43:39,673 INFO ai_trading: Saved market data at 2025-11-10 15:43:39 spot=25575.3
+2025-11-10 15:44:51,128 INFO ai_trading: Saved market data at 2025-11-10 15:44:51 spot=25575.3
+2025-11-10 15:45:33,593 INFO ai_trading: Saved market data at 2025-11-10 15:45:33 spot=25575.3
+2025-11-10 15:45:48,836 INFO ai_trading: Saved market data at 2025-11-10 15:45:48 spot=25575.3
+2025-11-10 15:46:17,209 INFO ai_trading: Saved market data at 2025-11-10 15:46:17 spot=25575.3
+2025-11-10 15:46:45,909 INFO ai_trading: Saved market data at 2025-11-10 15:46:45 spot=25575.3
+2025-11-10 15:47:05,375 INFO ai_trading: Saved market data at 2025-11-10 15:47:05 spot=25575.3
+2025-11-10 15:47:45,907 INFO ai_trading: Saved market data at 2025-11-10 15:47:45 spot=25575.3
+2025-11-10 15:48:01,332 INFO ai_trading: Saved market data at 2025-11-10 15:48:01 spot=25575.3
+2025-11-10 15:48:28,026 INFO ai_trading: Saved market data at 2025-11-10 15:48:27 spot=25575.3
+2025-11-10 15:48:34,918 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:49:05,310 INFO ai_trading: Saved market data at 2025-11-10 15:49:05 spot=25575.3
+2025-11-10 15:49:53,625 INFO ai_trading: Saved market data at 2025-11-10 15:49:53 spot=25575.3
+2025-11-10 15:50:28,283 INFO ai_trading: Saved market data at 2025-11-10 15:50:28 spot=25575.3
+2025-11-10 15:50:33,592 INFO ai_trading: Saved market data at 2025-11-10 15:50:33 spot=25575.3
+2025-11-10 15:50:57,608 INFO ai_trading: Saved market data at 2025-11-10 15:50:57 spot=25575.3
+2025-11-10 15:51:30,073 INFO ai_trading: Saved market data at 2025-11-10 15:51:30 spot=25575.3
+2025-11-10 15:52:12,486 INFO ai_trading: Saved market data at 2025-11-10 15:52:12 spot=25575.3
+2025-11-10 15:52:43,176 INFO ai_trading: Saved market data at 2025-11-10 15:52:43 spot=25575.3
+2025-11-10 15:52:55,143 INFO ai_trading: Saved market data at 2025-11-10 15:52:55 spot=25575.3
+2025-11-10 15:53:43,246 INFO ai_trading: Saved market data at 2025-11-10 15:53:43 spot=25575.3
+2025-11-10 15:54:25,112 INFO ai_trading: Saved market data at 2025-11-10 15:54:25 spot=25575.3
+2025-11-10 15:54:54,961 INFO ai_trading: Saved market data at 2025-11-10 15:54:54 spot=25575.3
+2025-11-10 15:55:05,778 INFO ai_trading: Saved market data at 2025-11-10 15:55:05 spot=25575.3
+2025-11-10 15:55:09,721 INFO ai_trading: Saved market data at 2025-11-10 15:55:09 spot=25575.3
+2025-11-10 15:55:19,019 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 15:55:49,369 INFO ai_trading: Saved market data at 2025-11-10 15:55:49 spot=25575.3
+2025-11-10 15:56:31,801 INFO ai_trading: Saved market data at 2025-11-10 15:56:31 spot=25575.3
+2025-11-10 15:57:13,350 INFO ai_trading: Saved market data at 2025-11-10 15:57:13 spot=25575.3
+2025-11-10 15:57:14,417 INFO ai_trading: Saved market data at 2025-11-10 15:57:14 spot=25575.3
+2025-11-10 15:58:13,489 INFO ai_trading: Saved market data at 2025-11-10 15:58:13 spot=25575.3
+2025-11-10 15:58:53,987 INFO ai_trading: Saved market data at 2025-11-10 15:58:53 spot=25575.3
+2025-11-10 15:59:24,546 INFO ai_trading: Saved market data at 2025-11-10 15:59:24 spot=25575.3
+2025-11-10 15:59:34,214 INFO ai_trading: Saved market data at 2025-11-10 15:59:34 spot=25575.3
+2025-11-10 15:59:36,131 INFO ai_trading: Saved market data at 2025-11-10 15:59:36 spot=25575.3
+2025-11-10 16:00:27,100 INFO ai_trading: Saved market data at 2025-11-10 16:00:27 spot=25575.3
+2025-11-10 16:01:09,059 INFO ai_trading: Saved market data at 2025-11-10 16:01:09 spot=25575.3
+2025-11-10 16:01:39,658 INFO ai_trading: Saved market data at 2025-11-10 16:01:39 spot=25575.3
+2025-11-10 16:01:50,749 INFO ai_trading: Saved market data at 2025-11-10 16:01:50 spot=25575.3
+2025-11-10 16:02:50,298 INFO ai_trading: Saved market data at 2025-11-10 16:02:50 spot=25575.3
+2025-11-10 16:03:32,105 INFO ai_trading: Saved market data at 2025-11-10 16:03:32 spot=25575.3
+2025-11-10 16:03:51,888 INFO ai_trading: Saved market data at 2025-11-10 16:03:51 spot=25575.3
+2025-11-10 16:04:07,506 INFO ai_trading: Saved market data at 2025-11-10 16:04:07 spot=25575.3
+2025-11-10 16:04:14,457 INFO ai_trading: Saved market data at 2025-11-10 16:04:14 spot=25575.3
+2025-11-10 16:05:07,237 INFO ai_trading: Saved market data at 2025-11-10 16:05:07 spot=25575.3
+2025-11-10 16:05:50,144 INFO ai_trading: Saved market data at 2025-11-10 16:05:50 spot=25575.3
+2025-11-10 16:06:04,420 INFO ai_trading: Saved market data at 2025-11-10 16:06:04 spot=25575.3
+2025-11-10 16:06:33,727 INFO ai_trading: Saved market data at 2025-11-10 16:06:33 spot=25575.3
+2025-11-10 16:07:22,000 INFO ai_trading: Saved market data at 2025-11-10 16:07:21 spot=25575.3
+2025-11-10 16:08:01,682 INFO ai_trading: Saved market data at 2025-11-10 16:08:01 spot=25575.3
+2025-11-10 16:08:15,491 INFO ai_trading: Saved market data at 2025-11-10 16:08:15 spot=25575.3
+2025-11-10 16:08:25,309 INFO ai_trading: Saved market data at 2025-11-10 16:08:25 spot=25575.3
+2025-11-10 16:08:44,500 INFO ai_trading: Saved market data at 2025-11-10 16:08:44 spot=25575.3
+2025-11-10 16:09:28,581 INFO ai_trading: Saved market data at 2025-11-10 16:09:28 spot=25575.3
+2025-11-10 16:10:09,046 INFO ai_trading: Saved market data at 2025-11-10 16:10:09 spot=25575.3
+2025-11-10 16:10:27,330 INFO ai_trading: Saved market data at 2025-11-10 16:10:27 spot=25575.3
+2025-11-10 16:10:50,105 INFO ai_trading: Saved market data at 2025-11-10 16:10:50 spot=25575.3
+2025-11-10 16:11:40,495 INFO ai_trading: Saved market data at 2025-11-10 16:11:40 spot=25575.3
+2025-11-10 16:12:24,361 INFO ai_trading: Saved market data at 2025-11-10 16:12:24 spot=25575.3
+2025-11-10 16:12:45,094 INFO ai_trading: Saved market data at 2025-11-10 16:12:45 spot=25575.3
+2025-11-10 16:12:46,287 INFO ai_trading: Saved market data at 2025-11-10 16:12:46 spot=25575.3
+2025-11-10 16:13:05,728 INFO ai_trading: Saved market data at 2025-11-10 16:13:05 spot=25575.3
+2025-11-10 16:14:03,401 INFO ai_trading: Saved market data at 2025-11-10 16:14:03 spot=25575.3
+2025-11-10 16:14:48,350 INFO ai_trading: Saved market data at 2025-11-10 16:14:48 spot=25575.3
+2025-11-10 16:15:00,085 INFO ai_trading: Saved market data at 2025-11-10 16:15:00 spot=25575.3
+2025-11-10 16:15:34,275 INFO ai_trading: Saved market data at 2025-11-10 16:15:34 spot=25575.3
+2025-11-10 16:16:27,064 INFO ai_trading: Saved market data at 2025-11-10 16:16:27 spot=25575.3
+2025-11-10 16:17:08,022 INFO ai_trading: Saved market data at 2025-11-10 16:17:07 spot=25575.3
+2025-11-10 16:17:19,139 INFO ai_trading: Saved market data at 2025-11-10 16:17:19 spot=25575.3
+2025-11-10 16:17:20,065 INFO ai_trading: Saved market data at 2025-11-10 16:17:20 spot=25575.3
+2025-11-10 16:17:51,562 INFO ai_trading: Saved market data at 2025-11-10 16:17:51 spot=25575.3
+2025-11-10 16:18:44,154 INFO ai_trading: Saved market data at 2025-11-10 16:18:44 spot=25575.3
+2025-11-10 16:19:26,804 INFO ai_trading: Saved market data at 2025-11-10 16:19:26 spot=25575.3
+2025-11-10 16:19:50,211 INFO ai_trading: Saved market data at 2025-11-10 16:19:50 spot=25575.3
+2025-11-10 16:20:10,586 INFO ai_trading: Saved market data at 2025-11-10 16:20:10 spot=25575.3
+2025-11-10 16:20:18,399 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:20:48,794 INFO ai_trading: Saved market data at 2025-11-10 16:20:48 spot=25575.3
+2025-11-10 16:21:36,017 INFO ai_trading: Saved market data at 2025-11-10 16:21:35 spot=25575.3
+2025-11-10 16:21:39,986 INFO ai_trading: Saved market data at 2025-11-10 16:21:39 spot=25575.3
+2025-11-10 16:22:04,725 INFO ai_trading: Saved market data at 2025-11-10 16:22:04 spot=25575.3
+2025-11-10 16:22:31,200 INFO ai_trading: Saved market data at 2025-11-10 16:22:31 spot=25575.3
+2025-11-10 16:23:23,482 INFO ai_trading: Saved market data at 2025-11-10 16:23:23 spot=25575.3
+2025-11-10 16:24:06,239 INFO ai_trading: Saved market data at 2025-11-10 16:24:06 spot=25575.3
+2025-11-10 16:24:21,747 INFO ai_trading: Saved market data at 2025-11-10 16:24:21 spot=25575.3
+2025-11-10 16:24:50,863 INFO ai_trading: Saved market data at 2025-11-10 16:24:50 spot=25575.3
+2025-11-10 16:25:43,602 INFO ai_trading: Saved market data at 2025-11-10 16:25:43 spot=25575.3
+2025-11-10 16:25:48,919 INFO ai_trading: Saved market data at 2025-11-10 16:25:48 spot=25575.3
+2025-11-10 16:26:26,410 INFO ai_trading: Saved market data at 2025-11-10 16:26:26 spot=25575.3
+2025-11-10 16:26:38,934 INFO ai_trading: Saved market data at 2025-11-10 16:26:38 spot=25575.3
+2025-11-10 16:27:09,309 INFO ai_trading: Saved market data at 2025-11-10 16:27:09 spot=25575.3
+2025-11-10 16:28:02,399 INFO ai_trading: Saved market data at 2025-11-10 16:28:02 spot=25575.3
+2025-11-10 16:28:50,183 INFO ai_trading: Saved market data at 2025-11-10 16:28:50 spot=25575.3
+2025-11-10 16:28:57,076 INFO ai_trading: Saved market data at 2025-11-10 16:28:57 spot=25575.3
+2025-11-10 16:29:33,191 INFO ai_trading: Saved market data at 2025-11-10 16:29:33 spot=25575.3
+2025-11-10 16:30:10,606 INFO ai_trading: Saved market data at 2025-11-10 16:30:10 spot=25575.3
+2025-11-10 16:30:22,631 INFO ai_trading: Saved market data at 2025-11-10 16:30:22 spot=25575.3
+2025-11-10 16:31:06,988 INFO ai_trading: Saved market data at 2025-11-10 16:31:06 spot=25575.3
+2025-11-10 16:31:15,606 INFO ai_trading: Saved market data at 2025-11-10 16:31:15 spot=25575.3
+2025-11-10 16:31:50,437 INFO ai_trading: Saved market data at 2025-11-10 16:31:50 spot=25575.3
+2025-11-10 16:32:43,910 INFO ai_trading: Saved market data at 2025-11-10 16:32:43 spot=25575.3
+2025-11-10 16:33:27,930 INFO ai_trading: Saved market data at 2025-11-10 16:33:27 spot=25575.3
+2025-11-10 16:33:32,057 INFO ai_trading: Saved market data at 2025-11-10 16:33:32 spot=25575.3
+2025-11-10 16:34:10,496 INFO ai_trading: Saved market data at 2025-11-10 16:34:10 spot=25575.3
+2025-11-10 16:34:23,114 INFO ai_trading: Saved market data at 2025-11-10 16:34:23 spot=25575.3
+2025-11-10 16:35:02,711 INFO ai_trading: Saved market data at 2025-11-10 16:35:02 spot=25575.3
+2025-11-10 16:35:46,024 INFO ai_trading: Saved market data at 2025-11-10 16:35:45 spot=25575.3
+2025-11-10 16:35:54,518 INFO ai_trading: Saved market data at 2025-11-10 16:35:54 spot=25575.3
+2025-11-10 16:36:30,717 INFO ai_trading: Saved market data at 2025-11-10 16:36:30 spot=25575.3
+2025-11-10 16:36:38,081 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:37:08,507 INFO ai_trading: Saved market data at 2025-11-10 16:37:08 spot=25575.3
+2025-11-10 16:37:15,431 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:37:45,823 INFO ai_trading: Saved market data at 2025-11-10 16:37:45 spot=25575.3
+2025-11-10 16:38:15,539 INFO ai_trading: Saved market data at 2025-11-10 16:38:15 spot=25575.3
+2025-11-10 16:38:36,730 INFO ai_trading: Saved market data at 2025-11-10 16:38:36 spot=25575.3
+2025-11-10 16:38:43,416 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:38:45,305 INFO ai_trading: Saved market data at 2025-11-10 16:38:45 spot=25575.3
+2025-11-10 16:39:13,771 INFO ai_trading: Saved market data at 2025-11-10 16:39:13 spot=25575.3
+2025-11-10 16:39:54,004 INFO ai_trading: Saved market data at 2025-11-10 16:39:53 spot=25575.3
+2025-11-10 16:40:28,062 INFO ai_trading: Saved market data at 2025-11-10 16:40:28 spot=25575.3
+2025-11-10 16:40:35,972 INFO ai_trading: Saved market data at 2025-11-10 16:40:35 spot=25575.3
+2025-11-10 16:41:39,626 INFO ai_trading: Saved market data at 2025-11-10 16:41:39 spot=25575.3
+2025-11-10 16:42:23,558 INFO ai_trading: Saved market data at 2025-11-10 16:42:23 spot=25575.3
+2025-11-10 16:42:46,165 INFO ai_trading: Saved market data at 2025-11-10 16:42:46 spot=25575.3
+2025-11-10 16:43:05,873 INFO ai_trading: Saved market data at 2025-11-10 16:43:05 spot=25575.3
+2025-11-10 16:43:06,015 INFO ai_trading: Saved market data at 2025-11-10 16:43:05 spot=25575.3
+2025-11-10 16:43:13,960 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:43:44,364 INFO ai_trading: Saved market data at 2025-11-10 16:43:44 spot=25575.3
+2025-11-10 16:44:06,513 INFO ai_trading: Saved market data at 2025-11-10 16:44:06 spot=25575.3
+2025-11-10 16:44:49,745 INFO ai_trading: Saved market data at 2025-11-10 16:44:49 spot=25575.3
+2025-11-10 16:45:01,962 INFO ai_trading: Saved market data at 2025-11-10 16:45:01 spot=25575.3
+2025-11-10 16:45:30,486 INFO ai_trading: Saved market data at 2025-11-10 16:45:30 spot=25575.3
+2025-11-10 16:46:17,802 INFO ai_trading: Saved market data at 2025-11-10 16:46:17 spot=25575.3
+2025-11-10 16:47:00,309 INFO ai_trading: Saved market data at 2025-11-10 16:47:00 spot=25575.3
+2025-11-10 16:47:17,427 INFO ai_trading: Saved market data at 2025-11-10 16:47:17 spot=25575.3
+2025-11-10 16:47:51,183 INFO ai_trading: Saved market data at 2025-11-10 16:47:51 spot=25575.3
+2025-11-10 16:47:55,392 INFO ai_trading: Saved market data at 2025-11-10 16:47:55 spot=25575.3
+2025-11-10 16:47:59,037 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:48:29,407 INFO ai_trading: Saved market data at 2025-11-10 16:48:29 spot=25575.3
+2025-11-10 16:49:11,405 INFO ai_trading: Saved market data at 2025-11-10 16:49:11 spot=25575.3
+2025-11-10 16:49:36,138 INFO ai_trading: Saved market data at 2025-11-10 16:49:36 spot=25575.3
+2025-11-10 16:49:54,004 INFO ai_trading: Saved market data at 2025-11-10 16:49:53 spot=25575.3
+2025-11-10 16:50:01,467 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:50:31,828 INFO ai_trading: Saved market data at 2025-11-10 16:50:31 spot=25575.3
+2025-11-10 16:50:38,770 ERROR ai_trading: AI Analysis Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+2025-11-10 16:51:09,186 INFO ai_trading: Saved market data at 2025-11-10 16:51:09 spot=25575.3
+2025-11-10 16:51:50,351 INFO ai_trading: Saved market data at 2025-11-10 16:51:50 spot=25575.3
+2025-11-10 16:52:00,411 INFO ai_trading: Saved market data at 2025-11-10 16:52:00 spot=25575.3
+2025-11-10 16:52:18,867 INFO ai_trading: Saved market data at 2025-11-10 16:52:18 spot=25575.3
+2025-11-10 16:52:54,140 INFO ai_trading: Saved market data at 2025-11-10 16:52:54 spot=25575.3
+2025-11-10 16:53:35,548 INFO ai_trading: Saved market data at 2025-11-10 16:53:35 spot=25575.3
+2025-11-10 16:54:02,289 INFO ai_trading: Saved market data at 2025-11-10 16:54:02 spot=25575.3
+2025-11-10 16:54:18,207 INFO ai_trading: Saved market data at 2025-11-10 16:54:18 spot=25575.3
+2025-11-10 16:55:09,820 INFO ai_trading: Saved market data at 2025-11-10 16:55:09 spot=25575.3
+2025-11-10 16:55:52,870 INFO ai_trading: Saved market data at 2025-11-10 16:55:52 spot=25575.3
+2025-11-10 16:56:17,470 INFO ai_trading: Saved market data at 2025-11-10 16:56:17 spot=25575.3
+2025-11-10 16:56:34,069 INFO ai_trading: Saved market data at 2025-11-10 16:56:34 spot=25575.3
+2025-11-10 16:56:35,320 INFO ai_trading: Saved market data at 2025-11-10 16:56:35 spot=25575.3
