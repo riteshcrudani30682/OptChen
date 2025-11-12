@@ -98,10 +98,12 @@ def monitor_option_chain(symbol="NIFTY", interval=60, atm_range=300):
                 
                 print(f"📞 Max Call OI: {max_call_oi_strike}")
                 print(f"📉 Max Put OI: {max_put_oi_strike}")
-                
+
                 # Save with timestamp
                 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-                filename = f"D:\\NSE_OptionChain\\monitor_{symbol}_{timestamp}.csv"
+                output_dir = os.path.join(os.getcwd(), "NSE_OptionChain")
+                os.makedirs(output_dir, exist_ok=True)
+                filename = os.path.join(output_dir, f"monitor_{symbol}_{timestamp}.csv")
                 nse.save_to_csv(atm_df, filename)
             
             print("\n" + "="*70)

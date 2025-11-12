@@ -224,6 +224,11 @@ class NSEOptionChain:
     def save_to_csv(self, df, filename="option_chain.csv"):
         """DataFrame ko CSV file mein save karo"""
         try:
+            # Create directory if it doesn't exist
+            directory = os.path.dirname(filename)
+            if directory:
+                os.makedirs(directory, exist_ok=True)
+
             df.to_csv(filename, index=False)
             print(f"✅ Data saved to: {filename}")
             return True
@@ -339,15 +344,17 @@ def main():
         print()
         print(atm_df.to_string(index=False))
         print()
-        
+
         # Save full data to CSV
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"D:\\NSE_OptionChain\\{symbol}_{timestamp}.csv"
-        
+        output_dir = os.path.join(os.getcwd(), "NSE_OptionChain")
+        os.makedirs(output_dir, exist_ok=True)
+
+        filename = os.path.join(output_dir, f"{symbol}_{timestamp}.csv")
         nse.save_to_csv(df, filename)
-        
+
         # Save ATM data separately
-        atm_filename = f"D:\\NSE_OptionChain\\{symbol}_ATM_{timestamp}.csv"
+        atm_filename = os.path.join(output_dir, f"{symbol}_ATM_{timestamp}.csv")
         nse.save_to_csv(atm_df, atm_filename)
         
         print()

@@ -503,7 +503,54 @@ class PaperTradingBot:
         
         print("=" * 80)
         print("\n[Analysis running every 5 minutes. Press Ctrl+C to stop]")
-    
+
+    def run_once(self):
+        """
+        Run a single iteration of the trading bot
+        Returns: tuple (metrics, ai_signal, stats)
+        """
+        # Step 1: Collect market data
+        raw_data = self.data_collector.get_option_chain(self.symbol)
+
+        if not raw_data:
+            print("❌ Failed to fetch data")
+            return None, None, None
+
+        metrics = self.data_collector.extract_metrics(raw_data)
+
+        if not metrics:
+            print("❌ Failed to extract metrics")
+            return None, None, None
+
+        # Step 2: Save data
+        self.ai_analyzer.save_market_data(metrics)
+
+        # Step 3: AI Analysis
+        ai_signal = self.ai_analyzer.analyze_with_ai(metrics)
+
+        if not ai_signal:
+            print("❌ AI analysis failed")
+            return metrics, None, None
+
+        # Step 4: Paper Trading Logic
+        if ai_signal['signal'] != 'STAY OUT' and not self.current_position:
+            # Enter position
+            self.current_position = {
+                'type': ai_signal['signal'],
+                'entry': metrics['spot_price'],
+                'timestamp': metrics['timestamp']
+            }
+            trade_id = self.ai_analyzer.record_trade(ai_signal, metrics['spot_price'])
+            print(f"📝 Trade opened: {ai_signal['signal']} at ₹{metrics['spot_price']}")
+
+        # Step 5: Get performance stats
+        stats = self.ai_analyzer.get_performance_stats()
+
+        # Step 6: Display dashboard
+        self.display_dashboard(metrics, ai_signal, stats)
+
+        return metrics, ai_signal, stats
+
     def run(self, interval=300):
         """
         Run the paper trading bot

@@ -2,7 +2,6 @@ requests
 pandas
 numpy
 ollama
-sqlite3
 matplotlib
 seaborn
 ta
